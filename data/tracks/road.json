@@ -1,0 +1,1982 @@
+[
+ {
+  "id": "gp-buenos-aires", 
+  "name": "Buenos Aires", 
+  "country": "Argentina", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.912, 
+    "turns": 13, 
+    "svg": "svg/gp-buenos-aires-1.svg", 
+    "seasons": [
+     1960, 
+     1960
+    ]
+   }, 
+   "2": {
+    "length_km": 3.346, 
+    "turns": 14, 
+    "svg": "svg/gp-buenos-aires-2.svg", 
+    "seasons": [
+     1972, 
+     1973
+    ]
+   }, 
+   "3": {
+    "length_km": 5.968, 
+    "turns": 16, 
+    "svg": "svg/gp-buenos-aires-3.svg", 
+    "seasons": [
+     1974, 
+     1981
+    ]
+   }, 
+   "4": {
+    "length_km": 4.259, 
+    "turns": 19, 
+    "svg": "svg/gp-buenos-aires-4.svg", 
+    "seasons": [
+     1995, 
+     1998
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-monte-carlo", 
+  "name": "Monte Carlo", 
+  "country": "Monaco", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "2": {
+    "length_km": 3.145, 
+    "turns": 13, 
+    "svg": "svg/gp-monte-carlo-2.svg", 
+    "seasons": [
+     1960, 
+     1972
+    ]
+   }, 
+   "3": {
+    "length_km": 3.278, 
+    "turns": 17, 
+    "svg": "svg/gp-monte-carlo-3.svg", 
+    "seasons": [
+     1973, 
+     1975
+    ]
+   }, 
+   "4": {
+    "length_km": 3.312, 
+    "turns": 20, 
+    "svg": "svg/gp-monte-carlo-4.svg", 
+    "seasons": [
+     1976, 
+     1985
+    ]
+   }, 
+   "5": {
+    "length_km": 3.328, 
+    "turns": 20, 
+    "svg": "svg/gp-monte-carlo-5.svg", 
+    "seasons": [
+     1986, 
+     2002
+    ]
+   }, 
+   "6": {
+    "length_km": 3.34, 
+    "turns": 19, 
+    "svg": "svg/gp-monte-carlo-6.svg", 
+    "seasons": [
+     2003, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-indianapolis", 
+  "name": "Indianapolis", 
+  "country": "United States of America", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.023, 
+    "turns": 4, 
+    "svg": "svg/gp-indianapolis-1.svg", 
+    "seasons": [
+     1960, 
+     1960
+    ]
+   }, 
+   "2": {
+    "length_km": 4.192, 
+    "turns": 13, 
+    "svg": "svg/gp-indianapolis-2.svg", 
+    "seasons": [
+     2000, 
+     2007
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-zandvoort", 
+  "name": "Zandvoort", 
+  "country": "Netherlands", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.193, 
+    "turns": 19, 
+    "svg": "svg/gp-zandvoort-1.svg", 
+    "seasons": [
+     1960, 
+     1971
+    ]
+   }, 
+   "2": {
+    "length_km": 4.226, 
+    "turns": 19, 
+    "svg": "svg/gp-zandvoort-2.svg", 
+    "seasons": [
+     1973, 
+     1978
+    ]
+   }, 
+   "3": {
+    "length_km": 4.226, 
+    "turns": 19, 
+    "svg": "svg/gp-zandvoort-3.svg", 
+    "seasons": [
+     1979, 
+     1979
+    ]
+   }, 
+   "4": {
+    "length_km": 4.252, 
+    "turns": 19, 
+    "svg": "svg/gp-zandvoort-4.svg", 
+    "seasons": [
+     1980, 
+     1985
+    ]
+   }, 
+   "5": {
+    "length_km": 4.259, 
+    "turns": 14, 
+    "svg": "svg/gp-zandvoort-5.svg", 
+    "seasons": [
+     2021, 
+     2026
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-stavelot", 
+  "name": "Stavelot", 
+  "country": "Belgium", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 14.12, 
+    "turns": 21, 
+    "svg": "svg/gp-stavelot-1.svg", 
+    "seasons": [
+     1960, 
+     1970
+    ]
+   }, 
+   "2": {
+    "length_km": 6.94, 
+    "turns": 19, 
+    "svg": "svg/gp-stavelot-2.svg", 
+    "seasons": [
+     1983, 
+     2002
+    ]
+   }, 
+   "3": {
+    "length_km": 6.976, 
+    "turns": 19, 
+    "svg": "svg/gp-stavelot-3.svg", 
+    "seasons": [
+     2004, 
+     2005
+    ]
+   }, 
+   "4": {
+    "length_km": 7.004, 
+    "turns": 19, 
+    "svg": "svg/gp-stavelot-4.svg", 
+    "seasons": [
+     2007, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-reims", 
+  "name": "Reims", 
+  "country": "France", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "2": {
+    "length_km": 8.302, 
+    "turns": 7, 
+    "svg": "svg/gp-reims-2.svg", 
+    "seasons": [
+     1960, 
+     1966
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-northamptonshire", 
+  "name": "Northamptonshire", 
+  "country": "United Kingdom", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.711, 
+    "turns": 8, 
+    "svg": "svg/gp-northamptonshire-1.svg", 
+    "seasons": [
+     1960, 
+     1973
+    ]
+   }, 
+   "2": {
+    "length_km": 4.719, 
+    "turns": 9, 
+    "svg": "svg/gp-northamptonshire-2.svg", 
+    "seasons": [
+     1975, 
+     1985
+    ]
+   }, 
+   "3": {
+    "length_km": 4.778, 
+    "turns": 9, 
+    "svg": "svg/gp-northamptonshire-3.svg", 
+    "seasons": [
+     1987, 
+     1990
+    ]
+   }, 
+   "4": {
+    "length_km": 5.226, 
+    "turns": 14, 
+    "svg": "svg/gp-northamptonshire-4.svg", 
+    "seasons": [
+     1991, 
+     1993
+    ]
+   }, 
+   "5": {
+    "length_km": 5.057, 
+    "turns": 17, 
+    "svg": "svg/gp-northamptonshire-5.svg", 
+    "seasons": [
+     1994, 
+     1995
+    ]
+   }, 
+   "6": {
+    "length_km": 5.072, 
+    "turns": 17, 
+    "svg": "svg/gp-northamptonshire-6.svg", 
+    "seasons": [
+     1996, 
+     1996
+    ]
+   }, 
+   "7": {
+    "length_km": 5.14, 
+    "turns": 17, 
+    "svg": "svg/gp-northamptonshire-7.svg", 
+    "seasons": [
+     1997, 
+     2009
+    ]
+   }, 
+   "8": {
+    "length_km": 5.901, 
+    "turns": 18, 
+    "svg": "svg/gp-northamptonshire-8.svg", 
+    "seasons": [
+     2010, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-porto", 
+  "name": "Porto", 
+  "country": "Portugal", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 7.406, 
+    "turns": 19, 
+    "svg": "svg/gp-porto-1.svg", 
+    "seasons": [
+     1960, 
+     1960
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-monza", 
+  "name": "Monza", 
+  "country": "Italy", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "2": {
+    "length_km": 10.0, 
+    "turns": 7, 
+    "svg": "svg/gp-monza-2.svg", 
+    "seasons": [
+     1960, 
+     1961
+    ]
+   }, 
+   "3": {
+    "length_km": 5.75, 
+    "turns": 5, 
+    "svg": "svg/gp-monza-3.svg", 
+    "seasons": [
+     1962, 
+     1971
+    ]
+   }, 
+   "4": {
+    "length_km": 5.775, 
+    "turns": 7, 
+    "svg": "svg/gp-monza-4.svg", 
+    "seasons": [
+     1972, 
+     1973
+    ]
+   }, 
+   "5": {
+    "length_km": 5.78, 
+    "turns": 10, 
+    "svg": "svg/gp-monza-5.svg", 
+    "seasons": [
+     1974, 
+     1975
+    ]
+   }, 
+   "6": {
+    "length_km": 5.8, 
+    "turns": 10, 
+    "svg": "svg/gp-monza-6.svg", 
+    "seasons": [
+     1976, 
+     1999
+    ]
+   }, 
+   "7": {
+    "length_km": 5.793, 
+    "turns": 11, 
+    "svg": "svg/gp-monza-7.svg", 
+    "seasons": [
+     2000, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-riverside", 
+  "name": "Riverside", 
+  "country": "United States of America", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.271, 
+    "turns": 9, 
+    "svg": "svg/gp-riverside-1.svg", 
+    "seasons": [
+     1960, 
+     1960
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-liverpool", 
+  "name": "Liverpool", 
+  "country": "United Kingdom", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.828, 
+    "turns": 8, 
+    "svg": "svg/gp-liverpool-1.svg", 
+    "seasons": [
+     1961, 
+     1962
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-nurburg", 
+  "name": "Nürburg", 
+  "country": "Germany", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 22.81, 
+    "turns": 160, 
+    "svg": "svg/gp-nurburg-1.svg", 
+    "seasons": [
+     1961, 
+     1976
+    ]
+   }, 
+   "2": {
+    "length_km": 4.542, 
+    "turns": 12, 
+    "svg": "svg/gp-nurburg-2.svg", 
+    "seasons": [
+     1984, 
+     1985
+    ]
+   }, 
+   "3": {
+    "length_km": 4.556, 
+    "turns": 12, 
+    "svg": "svg/gp-nurburg-3.svg", 
+    "seasons": [
+     1995, 
+     2001
+    ]
+   }, 
+   "4": {
+    "length_km": 5.148, 
+    "turns": 15, 
+    "svg": "svg/gp-nurburg-4.svg", 
+    "seasons": [
+     2002, 
+     2020
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-watkins-glen", 
+  "name": "Watkins Glen", 
+  "country": "United States of America", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.78, 
+    "turns": 8, 
+    "svg": "svg/gp-watkins-glen-1.svg", 
+    "seasons": [
+     1961, 
+     1970
+    ]
+   }, 
+   "2": {
+    "length_km": 5.435, 
+    "turns": 11, 
+    "svg": "svg/gp-watkins-glen-2.svg", 
+    "seasons": [
+     1971, 
+     1974
+    ]
+   }, 
+   "3": {
+    "length_km": 5.435, 
+    "turns": 11, 
+    "svg": "svg/gp-watkins-glen-3.svg", 
+    "seasons": [
+     1975, 
+     1980
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-rouen", 
+  "name": "Rouen", 
+  "country": "France", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "2": {
+    "length_km": 6.542, 
+    "turns": 12, 
+    "svg": "svg/gp-rouen-2.svg", 
+    "seasons": [
+     1962, 
+     1968
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-east-london", 
+  "name": "East London", 
+  "country": "South Africa", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.92, 
+    "turns": 9, 
+    "svg": "svg/gp-east-london-1.svg", 
+    "seasons": [
+     1962, 
+     1965
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-mexico-city", 
+  "name": "Mexico City", 
+  "country": "Mexico", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.0, 
+    "turns": 14, 
+    "svg": "svg/gp-mexico-city-1.svg", 
+    "seasons": [
+     1963, 
+     1970
+    ]
+   }, 
+   "2": {
+    "length_km": 4.421, 
+    "turns": 14, 
+    "svg": "svg/gp-mexico-city-2.svg", 
+    "seasons": [
+     1986, 
+     1992
+    ]
+   }, 
+   "3": {
+    "length_km": 4.304, 
+    "turns": 17, 
+    "svg": "svg/gp-mexico-city-3.svg", 
+    "seasons": [
+     2015, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-fawkham", 
+  "name": "Fawkham", 
+  "country": "United Kingdom", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.265, 
+    "turns": 9, 
+    "svg": "svg/gp-fawkham-1.svg", 
+    "seasons": [
+     1964, 
+     1974
+    ]
+   }, 
+   "2": {
+    "length_km": 4.207, 
+    "turns": 9, 
+    "svg": "svg/gp-fawkham-2.svg", 
+    "seasons": [
+     1976, 
+     1986
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-zeltweg", 
+  "name": "Zeltweg", 
+  "country": "Austria", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.186, 
+    "turns": 4, 
+    "svg": "svg/gp-zeltweg-1.svg", 
+    "seasons": [
+     1964, 
+     1964
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-clermont-ferrand", 
+  "name": "Clermont-Ferrand", 
+  "country": "France", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 8.055, 
+    "turns": 48, 
+    "svg": "svg/gp-clermont-ferrand-1.svg", 
+    "seasons": [
+     1965, 
+     1972
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-johannesburg", 
+  "name": "Johannesburg", 
+  "country": "South Africa", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.094, 
+    "turns": 9, 
+    "svg": "svg/gp-johannesburg-1.svg", 
+    "seasons": [
+     1967, 
+     1985
+    ]
+   }, 
+   "2": {
+    "length_km": 4.261, 
+    "turns": 13, 
+    "svg": "svg/gp-johannesburg-2.svg", 
+    "seasons": [
+     1992, 
+     1993
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-le-mans", 
+  "name": "Le Mans", 
+  "country": "France", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.422, 
+    "turns": 8, 
+    "svg": "svg/gp-le-mans-1.svg", 
+    "seasons": [
+     1967, 
+     1967
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-bowmanville", 
+  "name": "Bowmanville", 
+  "country": "Canada", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.957, 
+    "turns": 10, 
+    "svg": "svg/gp-bowmanville-1.svg", 
+    "seasons": [
+     1967, 
+     1977
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-madrid-north", 
+  "name": "Madrid North", 
+  "country": "Spain", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.404, 
+    "turns": 15, 
+    "svg": "svg/gp-madrid-north-1.svg", 
+    "seasons": [
+     1968, 
+     1979
+    ]
+   }, 
+   "2": {
+    "length_km": 3.312, 
+    "turns": 14, 
+    "svg": "svg/gp-madrid-north-2.svg", 
+    "seasons": [
+     1981, 
+     1981
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-mont-tremblant", 
+  "name": "Mont-Tremblant", 
+  "country": "Canada", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.265, 
+    "turns": 15, 
+    "svg": "svg/gp-mont-tremblant-1.svg", 
+    "seasons": [
+     1968, 
+     1970
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-barcelona", 
+  "name": "Barcelona", 
+  "country": "Spain", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.791, 
+    "turns": 12, 
+    "svg": "svg/gp-barcelona-1.svg", 
+    "seasons": [
+     1969, 
+     1975
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-hockenheim", 
+  "name": "Hockenheim", 
+  "country": "Germany", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 6.79, 
+    "turns": 14, 
+    "svg": "svg/gp-hockenheim-1.svg", 
+    "seasons": [
+     1970, 
+     1981
+    ]
+   }, 
+   "2": {
+    "length_km": 6.802, 
+    "turns": 16, 
+    "svg": "svg/gp-hockenheim-2.svg", 
+    "seasons": [
+     1982, 
+     1991
+    ]
+   }, 
+   "3": {
+    "length_km": 6.815, 
+    "turns": 16, 
+    "svg": "svg/gp-hockenheim-3.svg", 
+    "seasons": [
+     1992, 
+     2001
+    ]
+   }, 
+   "4": {
+    "length_km": 4.574, 
+    "turns": 17, 
+    "svg": "svg/gp-hockenheim-4.svg", 
+    "seasons": [
+     2002, 
+     2019
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-spielberg", 
+  "name": "Spielberg", 
+  "country": "Austria", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.911, 
+    "turns": 16, 
+    "svg": "svg/gp-spielberg-1.svg", 
+    "seasons": [
+     1970, 
+     1976
+    ]
+   }, 
+   "2": {
+    "length_km": 5.942, 
+    "turns": 18, 
+    "svg": "svg/gp-spielberg-2.svg", 
+    "seasons": [
+     1977, 
+     1987
+    ]
+   }, 
+   "3": {
+    "length_km": 4.326, 
+    "turns": 10, 
+    "svg": "svg/gp-spielberg-3.svg", 
+    "seasons": [
+     1997, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-le-castellet", 
+  "name": "Le Castellet", 
+  "country": "France", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.809, 
+    "turns": 14, 
+    "svg": "svg/gp-le-castellet-1.svg", 
+    "seasons": [
+     1971, 
+     1985
+    ]
+   }, 
+   "2": {
+    "length_km": 3.813, 
+    "turns": 9, 
+    "svg": "svg/gp-le-castellet-2.svg", 
+    "seasons": [
+     1986, 
+     1990
+    ]
+   }, 
+   "3": {
+    "length_km": 5.842, 
+    "turns": 15, 
+    "svg": "svg/gp-le-castellet-3.svg", 
+    "seasons": [
+     2018, 
+     2022
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-nivelles", 
+  "name": "Nivelles", 
+  "country": "Belgium", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.724, 
+    "turns": 7, 
+    "svg": "svg/gp-nivelles-1.svg", 
+    "seasons": [
+     1972, 
+     1974
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-sao-paulo", 
+  "name": "São Paulo", 
+  "country": "Brazil", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 7.96, 
+    "turns": 26, 
+    "svg": "svg/gp-sao-paulo-1.svg", 
+    "seasons": [
+     1973, 
+     1980
+    ]
+   }, 
+   "2": {
+    "length_km": 4.325, 
+    "turns": 15, 
+    "svg": "svg/gp-sao-paulo-2.svg", 
+    "seasons": [
+     1990, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-heusden", 
+  "name": "Heusden", 
+  "country": "Belgium", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.22, 
+    "turns": 14, 
+    "svg": "svg/gp-heusden-1.svg", 
+    "seasons": [
+     1973, 
+     1973
+    ]
+   }, 
+   "2": {
+    "length_km": 4.262, 
+    "turns": 15, 
+    "svg": "svg/gp-heusden-2.svg", 
+    "seasons": [
+     1975, 
+     1984
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-anderstorp", 
+  "name": "Anderstorp", 
+  "country": "Sweden", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.018, 
+    "turns": 8, 
+    "svg": "svg/gp-anderstorp-1.svg", 
+    "seasons": [
+     1973, 
+     1978
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-dijon", 
+  "name": "Dijon", 
+  "country": "France", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.289, 
+    "turns": 8, 
+    "svg": "svg/gp-dijon-1.svg", 
+    "seasons": [
+     1974, 
+     1974
+    ]
+   }, 
+   "2": {
+    "length_km": 3.801, 
+    "turns": 12, 
+    "svg": "svg/gp-dijon-2.svg", 
+    "seasons": [
+     1977, 
+     1984
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-long-beach", 
+  "name": "Long Beach", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.251, 
+    "turns": 13, 
+    "svg": "svg/gp-long-beach-1.svg", 
+    "seasons": [
+     1976, 
+     1981
+    ]
+   }, 
+   "2": {
+    "length_km": 3.428, 
+    "turns": 18, 
+    "svg": "svg/gp-long-beach-2.svg", 
+    "seasons": [
+     1982, 
+     1982
+    ]
+   }, 
+   "3": {
+    "length_km": 3.275, 
+    "turns": 18, 
+    "svg": "svg/gp-long-beach-3.svg", 
+    "seasons": [
+     1983, 
+     1983
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-oyama", 
+  "name": "Oyama", 
+  "country": "Japan", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.359, 
+    "turns": 8, 
+    "svg": "svg/gp-oyama-1.svg", 
+    "seasons": [
+     1976, 
+     1977
+    ]
+   }, 
+   "2": {
+    "length_km": 4.563, 
+    "turns": 16, 
+    "svg": "svg/gp-oyama-2.svg", 
+    "seasons": [
+     2007, 
+     2008
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-rio-de-janeiro", 
+  "name": "Rio de Janeiro", 
+  "country": "Brazil", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.031, 
+    "turns": 11, 
+    "svg": "svg/gp-rio-de-janeiro-1.svg", 
+    "seasons": [
+     1978, 
+     1989
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-montreal", 
+  "name": "Montreal", 
+  "country": "Canada", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.5, 
+    "turns": 19, 
+    "svg": "svg/gp-montreal-1.svg", 
+    "seasons": [
+     1978, 
+     1978
+    ]
+   }, 
+   "2": {
+    "length_km": 4.5, 
+    "turns": 19, 
+    "svg": "svg/gp-montreal-2.svg", 
+    "seasons": [
+     1979, 
+     1986
+    ]
+   }, 
+   "3": {
+    "length_km": 4.39, 
+    "turns": 17, 
+    "svg": "svg/gp-montreal-3.svg", 
+    "seasons": [
+     1988, 
+     1993
+    ]
+   }, 
+   "4": {
+    "length_km": 4.45, 
+    "turns": 20, 
+    "svg": "svg/gp-montreal-4.svg", 
+    "seasons": [
+     1994, 
+     1995
+    ]
+   }, 
+   "5": {
+    "length_km": 4.421, 
+    "turns": 13, 
+    "svg": "svg/gp-montreal-5.svg", 
+    "seasons": [
+     1996, 
+     2001
+    ]
+   }, 
+   "6": {
+    "length_km": 4.361, 
+    "turns": 14, 
+    "svg": "svg/gp-montreal-6.svg", 
+    "seasons": [
+     2002, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-imola", 
+  "name": "Imola", 
+  "country": "Italy", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.04, 
+    "turns": 22, 
+    "svg": "svg/gp-imola-1.svg", 
+    "seasons": [
+     1980, 
+     1994
+    ]
+   }, 
+   "2": {
+    "length_km": 4.895, 
+    "turns": 22, 
+    "svg": "svg/gp-imola-2.svg", 
+    "seasons": [
+     1995, 
+     2006
+    ]
+   }, 
+   "3": {
+    "length_km": 4.909, 
+    "turns": 19, 
+    "svg": "svg/gp-imola-3.svg", 
+    "seasons": [
+     2020, 
+     2025
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-las-vegas-parking-lot", 
+  "name": "Las Vegas Parking Lot", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.65, 
+    "turns": 14, 
+    "svg": "svg/gp-las-vegas-parking-lot-1.svg", 
+    "seasons": [
+     1981, 
+     1982
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-detroit", 
+  "name": "Detroit", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.168, 
+    "turns": 24, 
+    "svg": "svg/gp-detroit-1.svg", 
+    "seasons": [
+     1982, 
+     1982
+    ]
+   }, 
+   "2": {
+    "length_km": 4.023, 
+    "turns": 22, 
+    "svg": "svg/gp-detroit-2.svg", 
+    "seasons": [
+     1983, 
+     1988
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-dallas", 
+  "name": "Dallas", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.901, 
+    "turns": 23, 
+    "svg": "svg/gp-dallas-1.svg", 
+    "seasons": [
+     1984, 
+     1984
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-estoril", 
+  "name": "Estoril", 
+  "country": "Portugal", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.349, 
+    "turns": 11, 
+    "svg": "svg/gp-estoril-1.svg", 
+    "seasons": [
+     1984, 
+     1993
+    ]
+   }, 
+   "2": {
+    "length_km": 4.36, 
+    "turns": 13, 
+    "svg": "svg/gp-estoril-2.svg", 
+    "seasons": [
+     1994, 
+     1996
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-adelaide", 
+  "name": "Adelaide", 
+  "country": "Australia", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.78, 
+    "turns": 16, 
+    "svg": "svg/gp-adelaide-1.svg", 
+    "seasons": [
+     1985, 
+     1995
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-jerez-de-la-frontera", 
+  "name": "Jerez de la Frontera", 
+  "country": "Spain", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.218, 
+    "turns": 16, 
+    "svg": "svg/gp-jerez-de-la-frontera-1.svg", 
+    "seasons": [
+     1986, 
+     1990
+    ]
+   }, 
+   "2": {
+    "length_km": 4.428, 
+    "turns": 15, 
+    "svg": "svg/gp-jerez-de-la-frontera-2.svg", 
+    "seasons": [
+     1994, 
+     1997
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-budapest", 
+  "name": "Budapest", 
+  "country": "Hungary", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.014, 
+    "turns": 16, 
+    "svg": "svg/gp-budapest-1.svg", 
+    "seasons": [
+     1986, 
+     1988
+    ]
+   }, 
+   "2": {
+    "length_km": 3.968, 
+    "turns": 13, 
+    "svg": "svg/gp-budapest-2.svg", 
+    "seasons": [
+     1989, 
+     2002
+    ]
+   }, 
+   "3": {
+    "length_km": 4.381, 
+    "turns": 14, 
+    "svg": "svg/gp-budapest-3.svg", 
+    "seasons": [
+     2003, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-suzuka", 
+  "name": "Suzuka", 
+  "country": "Japan", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.86, 
+    "turns": 18, 
+    "svg": "svg/gp-suzuka-1.svg", 
+    "seasons": [
+     1987, 
+     2002
+    ]
+   }, 
+   "2": {
+    "length_km": 5.807, 
+    "turns": 18, 
+    "svg": "svg/gp-suzuka-2.svg", 
+    "seasons": [
+     2003, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-phoenix", 
+  "name": "Phoenix", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.8, 
+    "turns": 15, 
+    "svg": "svg/gp-phoenix-1.svg", 
+    "seasons": [
+     1989, 
+     1990
+    ]
+   }, 
+   "2": {
+    "length_km": 3.721, 
+    "turns": 15, 
+    "svg": "svg/gp-phoenix-2.svg", 
+    "seasons": [
+     1991, 
+     1991
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-nevers", 
+  "name": "Nevers", 
+  "country": "France", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.271, 
+    "turns": 17, 
+    "svg": "svg/gp-nevers-1.svg", 
+    "seasons": [
+     1991, 
+     1991
+    ]
+   }, 
+   "2": {
+    "length_km": 4.25, 
+    "turns": 15, 
+    "svg": "svg/gp-nevers-2.svg", 
+    "seasons": [
+     1992, 
+     2002
+    ]
+   }, 
+   "3": {
+    "length_km": 4.411, 
+    "turns": 17, 
+    "svg": "svg/gp-nevers-3.svg", 
+    "seasons": [
+     2003, 
+     2008
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-montmelo", 
+  "name": "Montmeló", 
+  "country": "Spain", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.747, 
+    "turns": 14, 
+    "svg": "svg/gp-montmelo-1.svg", 
+    "seasons": [
+     1991, 
+     1994
+    ]
+   }, 
+   "2": {
+    "length_km": 4.727, 
+    "turns": 13, 
+    "svg": "svg/gp-montmelo-2.svg", 
+    "seasons": [
+     1995, 
+     2003
+    ]
+   }, 
+   "3": {
+    "length_km": 4.627, 
+    "turns": 14, 
+    "svg": "svg/gp-montmelo-3.svg", 
+    "seasons": [
+     2004, 
+     2006
+    ]
+   }, 
+   "4": {
+    "length_km": 4.655, 
+    "turns": 16, 
+    "svg": "svg/gp-montmelo-4.svg", 
+    "seasons": [
+     2007, 
+     2020
+    ]
+   }, 
+   "5": {
+    "length_km": 4.675, 
+    "turns": 16, 
+    "svg": "svg/gp-montmelo-5.svg", 
+    "seasons": [
+     2021, 
+     2022
+    ]
+   }, 
+   "6": {
+    "length_km": 4.657, 
+    "turns": 14, 
+    "svg": "svg/gp-montmelo-6.svg", 
+    "seasons": [
+     2023, 
+     2026
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-leicestershire", 
+  "name": "Leicestershire", 
+  "country": "United Kingdom", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.023, 
+    "turns": 12, 
+    "svg": "svg/gp-leicestershire-1.svg", 
+    "seasons": [
+     1993, 
+     1993
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-mimasaka", 
+  "name": "Mimasaka", 
+  "country": "Japan", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 3.703, 
+    "turns": 13, 
+    "svg": "svg/gp-mimasaka-1.svg", 
+    "seasons": [
+     1994, 
+     1995
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-melbourne", 
+  "name": "Melbourne", 
+  "country": "Australia", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.303, 
+    "turns": 16, 
+    "svg": "svg/gp-melbourne-1.svg", 
+    "seasons": [
+     1996, 
+     2019
+    ]
+   }, 
+   "2": {
+    "length_km": 5.278, 
+    "turns": 14, 
+    "svg": "svg/gp-melbourne-2.svg", 
+    "seasons": [
+     2022, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-sepang", 
+  "name": "Sepang", 
+  "country": "Malaysia", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.543, 
+    "turns": 15, 
+    "svg": "svg/gp-sepang-1.svg", 
+    "seasons": [
+     1999, 
+     2026
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-sakhir", 
+  "name": "Sakhir", 
+  "country": "Bahrain", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.412, 
+    "turns": 15, 
+    "svg": "svg/gp-sakhir-1.svg", 
+    "seasons": [
+     2004, 
+     2027
+    ]
+   }, 
+   "2": {
+    "length_km": 6.299, 
+    "turns": 23, 
+    "svg": "svg/gp-sakhir-2.svg", 
+    "seasons": [
+     2010, 
+     2010
+    ]
+   }, 
+   "3": {
+    "length_km": 3.543, 
+    "turns": 11, 
+    "svg": "svg/gp-sakhir-3.svg", 
+    "seasons": [
+     2020, 
+     2020
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-shanghai", 
+  "name": "Shanghai", 
+  "country": "China", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.451, 
+    "turns": 16, 
+    "svg": "svg/gp-shanghai-1.svg", 
+    "seasons": [
+     2004, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-istanbul", 
+  "name": "Istanbul", 
+  "country": "Turkey", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.338, 
+    "turns": 14, 
+    "svg": "svg/gp-istanbul-1.svg", 
+    "seasons": [
+     2005, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-valencia", 
+  "name": "Valencia", 
+  "country": "Spain", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.419, 
+    "turns": 25, 
+    "svg": "svg/gp-valencia-1.svg", 
+    "seasons": [
+     2008, 
+     2012
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-singapore", 
+  "name": "Singapore", 
+  "country": "Singapore", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.073, 
+    "turns": 23, 
+    "svg": "svg/gp-singapore-1.svg", 
+    "seasons": [
+     2008, 
+     2012
+    ]
+   }, 
+   "2": {
+    "length_km": 5.065, 
+    "turns": 23, 
+    "svg": "svg/gp-singapore-2.svg", 
+    "seasons": [
+     2013, 
+     2014
+    ]
+   }, 
+   "3": {
+    "length_km": 5.065, 
+    "turns": 23, 
+    "svg": "svg/gp-singapore-3.svg", 
+    "seasons": [
+     2015, 
+     2022
+    ]
+   }, 
+   "4": {
+    "length_km": 4.94, 
+    "turns": 19, 
+    "svg": "svg/gp-singapore-4.svg", 
+    "seasons": [
+     2023, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-abu-dhabi", 
+  "name": "Abu Dhabi", 
+  "country": "United Arab Emirates", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.554, 
+    "turns": 21, 
+    "svg": "svg/gp-abu-dhabi-1.svg", 
+    "seasons": [
+     2009, 
+     2020
+    ]
+   }, 
+   "2": {
+    "length_km": 5.281, 
+    "turns": 16, 
+    "svg": "svg/gp-abu-dhabi-2.svg", 
+    "seasons": [
+     2021, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-yeongam", 
+  "name": "Yeongam", 
+  "country": "South Korea", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.615, 
+    "turns": 18, 
+    "svg": "svg/gp-yeongam-1.svg", 
+    "seasons": [
+     2010, 
+     2013
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-greater-noida", 
+  "name": "Greater Noida", 
+  "country": "India", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.125, 
+    "turns": 16, 
+    "svg": "svg/gp-greater-noida-1.svg", 
+    "seasons": [
+     2011, 
+     2013
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-austin", 
+  "name": "Austin", 
+  "country": "United States of America", 
+  "kind": "race", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.513, 
+    "turns": 20, 
+    "svg": "svg/gp-austin-1.svg", 
+    "seasons": [
+     2012, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-sochi", 
+  "name": "Sochi", 
+  "country": "Russia", 
+  "kind": "road", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.848, 
+    "turns": 18, 
+    "svg": "svg/gp-sochi-1.svg", 
+    "seasons": [
+     2014, 
+     2021
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-baku", 
+  "name": "Baku", 
+  "country": "Azerbaijan", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 6.003, 
+    "turns": 20, 
+    "svg": "svg/gp-baku-1.svg", 
+    "seasons": [
+     2016, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-scarperia", 
+  "name": "Scarperia", 
+  "country": "Italy", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.245, 
+    "turns": 15, 
+    "svg": "svg/gp-scarperia-1.svg", 
+    "seasons": [
+     2020, 
+     2020
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-portimao", 
+  "name": "Portimão", 
+  "country": "Portugal", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 4.653, 
+    "turns": 15, 
+    "svg": "svg/gp-portimao-1.svg", 
+    "seasons": [
+     2020, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-lusail", 
+  "name": "Lusail", 
+  "country": "Qatar", 
+  "kind": "race", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.38, 
+    "turns": 16, 
+    "svg": "svg/gp-lusail-1.svg", 
+    "seasons": [
+     2021, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-jeddah", 
+  "name": "Jeddah", 
+  "country": "Saudi Arabia", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 6.174, 
+    "turns": 27, 
+    "svg": "svg/gp-jeddah-1.svg", 
+    "seasons": [
+     2021, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-miami", 
+  "name": "Miami", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.412, 
+    "turns": 19, 
+    "svg": "svg/gp-miami-1.svg", 
+    "seasons": [
+     2022, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-las-vegas", 
+  "name": "Las Vegas", 
+  "country": "United States of America", 
+  "kind": "street", 
+  "direction": "anti-clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 6.201, 
+    "turns": 17, 
+    "svg": "svg/gp-las-vegas-1.svg", 
+    "seasons": [
+     2023, 
+     2027
+    ]
+   }
+  }
+ }, 
+ {
+  "id": "gp-madrid", 
+  "name": "Madrid", 
+  "country": "Spain", 
+  "kind": "street", 
+  "direction": "clockwise", 
+  "layouts": {
+   "1": {
+    "length_km": 5.416, 
+    "turns": 22, 
+    "svg": "svg/gp-madrid-1.svg", 
+    "seasons": [
+     2026, 
+     2027
+    ]
+   }
+  }
+ }
+]

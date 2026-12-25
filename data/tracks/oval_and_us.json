@@ -1,0 +1,1734 @@
+[
+ {
+  "id": "ov-charlotte-fairgrounds", 
+  "name": "Charlotte Fairgrounds", 
+  "location": "Charlotte, North Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-columbia", 
+  "name": "Columbia", 
+  "location": "Cayce, South Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-daytona-beach", 
+  "name": "Daytona Beach", 
+  "location": "Daytona Beach, Florida", 
+  "shape": "superspeedway", 
+  "lengths_mi": [
+   2.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-north-wilkesboro", 
+  "name": "North Wilkesboro", 
+  "location": "North Wilkesboro, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.625
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-phoenix-fairgrounds", 
+  "name": "Phoenix Fairgrounds", 
+  "location": "Phoenix, Arizona", 
+  "shape": "dirt mile", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-martinsville", 
+  "name": "Martinsville", 
+  "location": "Ridgeway, Virginia", 
+  "shape": "paperclip oval", 
+  "lengths_mi": [
+   0.5, 
+   0.526, 
+   0.525
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-hickory", 
+  "name": "Hickory", 
+  "location": "Hickory, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.4, 
+   0.363
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-wilson", 
+  "name": "Wilson", 
+  "location": "Wilson, North Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-winston-salem", 
+  "name": "Winston-Salem", 
+  "location": "Winston-Salem, North Carolina", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-greenville", 
+  "name": "Greenville", 
+  "location": "Greenville, South Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-weaverville", 
+  "name": "Weaverville", 
+  "location": "Weaverville, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-darlington", 
+  "name": "Darlington", 
+  "location": "Darlington, South Carolina", 
+  "shape": "egg-shaped oval", 
+  "lengths_mi": [
+   1.375, 
+   1.366
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-spartanburg", 
+  "name": "Spartanburg", 
+  "location": "Spartanburg, South Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-hillsborough", 
+  "name": "Hillsborough", 
+  "location": "Hillsborough, North Carolina", 
+  "shape": "dirt mile", 
+  "lengths_mi": [
+   0.9
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-richmond", 
+  "name": "Richmond", 
+  "location": "Richmond, Virginia", 
+  "shape": "short D-oval", 
+  "lengths_mi": [
+   0.5, 
+   1.0, 
+   0.625, 
+   0.542, 
+   0.75
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-hanford", 
+  "name": "Hanford", 
+  "location": "Hanford, California", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.4
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-charlotte", 
+  "name": "Charlotte", 
+  "location": "Concord, North Carolina", 
+  "shape": "quad-oval", 
+  "lengths_mi": [
+   1.5, 
+   2.58, 
+   1.017
+  ], 
+  "surfaces": [
+   "paved", 
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-pittsburgh", 
+  "name": "Pittsburgh", 
+  "location": "Pittsburgh, Pennsylvania", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-montgomery-airfield", 
+  "name": "Montgomery Airfield", 
+  "location": "Montgomery, New York", 
+  "shape": "airfield course", 
+  "lengths_mi": [
+   2.0
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-myrtle-beach", 
+  "name": "Myrtle Beach", 
+  "location": "Myrtle Beach, South Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5, 
+   0.538
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-atlanta", 
+  "name": "Atlanta", 
+  "location": "Hampton, Georgia", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.5, 
+   1.522, 
+   1.54
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-midfield", 
+  "name": "Midfield", 
+  "location": "Birmingham, Alabama", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-nashville-fairgrounds", 
+  "name": "Nashville Fairgrounds", 
+  "location": "Nashville, Tennessee", 
+  "shape": "high-banked short oval", 
+  "lengths_mi": [
+   0.5, 
+   0.596
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-south-boston", 
+  "name": "South Boston", 
+  "location": "South Boston, Virginia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.25, 
+   0.375, 
+   0.357, 
+   0.4
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-sacramento", 
+  "name": "Sacramento", 
+  "location": "Sacramento, California", 
+  "shape": "dirt mile", 
+  "lengths_mi": [
+   1.0, 
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-sumter", 
+  "name": "Sumter", 
+  "location": "Sumter, South Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-jacksonville", 
+  "name": "Jacksonville", 
+  "location": "Jacksonville, Florida", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-riverside", 
+  "name": "Riverside", 
+  "location": "Riverside, California", 
+  "shape": "road course", 
+  "lengths_mi": [
+   1.5, 
+   2.7, 
+   2.62
+  ], 
+  "surfaces": [
+   "paved", 
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-los-angeles", 
+  "name": "Los Angeles", 
+  "location": "Los Angeles, California", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-birmingham", 
+  "name": "Birmingham", 
+  "location": "Birmingham, Alabama", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5, 
+   0.625
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-norwood", 
+  "name": "Norwood", 
+  "location": "Norwood, Massachusetts", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-hartsville", 
+  "name": "Hartsville", 
+  "location": "Hartsville, South Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.333
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-roanoke", 
+  "name": "Roanoke", 
+  "location": "Roanoke, Virginia", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-bristol", 
+  "name": "Bristol", 
+  "location": "Bristol, Tennessee", 
+  "shape": "high-banked short oval", 
+  "lengths_mi": [
+   0.533, 
+   0.5, 
+   0.527
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-midlothian", 
+  "name": "Midlothian", 
+  "location": "Midlothian, Virginia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.25, 
+   0.333
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-concord", 
+  "name": "Concord", 
+  "location": "Concord, North Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-savannah", 
+  "name": "Savannah", 
+  "location": "Savannah, Georgia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-augusta-short-track", 
+  "name": "Augusta Short Track", 
+  "location": "Augusta, Georgia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-asheville", 
+  "name": "Asheville", 
+  "location": "Asheville, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.4, 
+   0.333
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-chattanooga", 
+  "name": "Chattanooga", 
+  "location": "Chattanooga, Tennessee", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.333
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-huntsville", 
+  "name": "Huntsville", 
+  "location": "Huntsville, Alabama", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-valdosta", 
+  "name": "Valdosta", 
+  "location": "Valdosta, Georgia", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-moyock", 
+  "name": "Moyock", 
+  "location": "Moyock, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.25, 
+   0.333
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-tampa", 
+  "name": "Tampa", 
+  "location": "Tampa, Florida", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.3
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-randleman", 
+  "name": "Randleman", 
+  "location": "Randleman, North Carolina", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-manassas", 
+  "name": "Manassas", 
+  "location": "Manassas, Virginia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-old-bridge", 
+  "name": "Old Bridge", 
+  "location": "Old Bridge, New Jersey", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-bridgehampton", 
+  "name": "Bridgehampton", 
+  "location": "Bridgehampton, New York", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.85
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-huntington", 
+  "name": "Huntington", 
+  "location": "Huntington, West Virginia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375, 
+   0.438, 
+   0.437, 
+   0.455
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-augusta", 
+  "name": "Augusta", 
+  "location": "Augusta, Georgia", 
+  "shape": "road course", 
+  "lengths_mi": [
+   3.0, 
+   0.5
+  ], 
+  "surfaces": [
+   "road", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-hampton", 
+  "name": "Hampton", 
+  "location": "Hampton, Virginia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.4, 
+   0.395
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-islip", 
+  "name": "Islip", 
+  "location": "Islip, New York", 
+  "shape": "flat quarter mile", 
+  "lengths_mi": [
+   0.2
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-watkins-glen", 
+  "name": "Watkins Glen", 
+  "location": "Watkins Glen, New York", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.3, 
+   2.428, 
+   2.45
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-new-oxford", 
+  "name": "New Oxford", 
+  "location": "New Oxford, Pennsylvania", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-harris", 
+  "name": "Harris", 
+  "location": "Harris, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.333, 
+   0.3
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-shelby", 
+  "name": "Shelby", 
+  "location": "Shelby, North Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-maryville", 
+  "name": "Maryville", 
+  "location": "Maryville, Tennessee", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5, 
+   0.52
+  ], 
+  "surfaces": [
+   "dirt", 
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-beltsville", 
+  "name": "Beltsville", 
+  "location": "Beltsville, Maryland", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-rockingham", 
+  "name": "Rockingham", 
+  "location": "Rockingham, North Carolina", 
+  "shape": "one-mile oval", 
+  "lengths_mi": [
+   1.0, 
+   1.017, 
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-macon", 
+  "name": "Macon", 
+  "location": "Byron, Georgia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5, 
+   0.534, 
+   0.548
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-monroe-dirt", 
+  "name": "Monroe Dirt", 
+  "location": "Monroe, North Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-oxford", 
+  "name": "Oxford", 
+  "location": "Oxford, Maine", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.333
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-fonda", 
+  "name": "Fonda", 
+  "location": "Fonda, New York", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-montgomery", 
+  "name": "Montgomery", 
+  "location": "Montgomery, Alabama", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-trenton", 
+  "name": "Trenton", 
+  "location": "Trenton, New Jersey", 
+  "shape": "dogleg mile", 
+  "lengths_mi": [
+   1.0, 
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-jefferson", 
+  "name": "Jefferson", 
+  "location": "Jefferson, Georgia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-michigan", 
+  "name": "Michigan", 
+  "location": "Brooklyn, Michigan", 
+  "shape": "two-mile oval", 
+  "lengths_mi": [
+   2.0, 
+   2.04
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-kingsport", 
+  "name": "Kingsport", 
+  "location": "Kingsport, Tennessee", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.4, 
+   0.337
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-raleigh", 
+  "name": "Raleigh", 
+  "location": "Raleigh, North Carolina", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-dover", 
+  "name": "Dover", 
+  "location": "Dover, Delaware", 
+  "shape": "high-banked mile", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-thompson", 
+  "name": "Thompson", 
+  "location": "Thompson, Connecticut", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.625, 
+   0.542
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-talladega", 
+  "name": "Talladega", 
+  "location": "Talladega, Alabama", 
+  "shape": "superspeedway", 
+  "lengths_mi": [
+   2.66
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-college-station", 
+  "name": "College Station", 
+  "location": "College Station, Texas", 
+  "shape": "two-mile oval", 
+  "lengths_mi": [
+   2.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-malta", 
+  "name": "Malta", 
+  "location": "Malta, New York", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.362
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-ontario", 
+  "name": "Ontario", 
+  "location": "Ontario, California", 
+  "shape": "rectangular superspeedway", 
+  "lengths_mi": [
+   2.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-charlotte-short-track", 
+  "name": "Charlotte Short Track", 
+  "location": "Charlotte, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.542
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-houston", 
+  "name": "Houston", 
+  "location": "Houston, Texas", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-pennsylvania", 
+  "name": "Pennsylvania", 
+  "location": "Long Pond, Pennsylvania", 
+  "shape": "triangle superspeedway", 
+  "lengths_mi": [
+   2.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-phoenix", 
+  "name": "Phoenix", 
+  "location": "Avondale, Arizona", 
+  "shape": "dogleg mile", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-sonoma", 
+  "name": "Sonoma", 
+  "location": "Sonoma, California", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.52, 
+   1.949, 
+   1.99, 
+   2.0
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-new-hampshire", 
+  "name": "New Hampshire", 
+  "location": "Loudon, New Hampshire", 
+  "shape": "flat mile", 
+  "lengths_mi": [
+   1.058, 
+   1.06
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-indianapolis", 
+  "name": "Indianapolis", 
+  "location": "Speedway, Indiana", 
+  "shape": "rectangular superspeedway", 
+  "lengths_mi": [
+   2.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-fort-worth", 
+  "name": "Fort Worth", 
+  "location": "Fort Worth, Texas", 
+  "shape": "quad-oval", 
+  "lengths_mi": [
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-fontana", 
+  "name": "Fontana", 
+  "location": "Fontana, California", 
+  "shape": "two-mile oval", 
+  "lengths_mi": [
+   2.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-las-vegas", 
+  "name": "Las Vegas", 
+  "location": "Las Vegas, Nevada", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-miami", 
+  "name": "Miami", 
+  "location": "Homestead, Florida", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-joliet", 
+  "name": "Joliet", 
+  "location": "Joliet, Illinois", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-kansas-city", 
+  "name": "Kansas City", 
+  "location": "Kansas City, Kansas", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-kentucky", 
+  "name": "Kentucky", 
+  "location": "Sparta, Kentucky", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-charlotte-road-course", 
+  "name": "Charlotte Road Course", 
+  "location": "Concord, North Carolina", 
+  "shape": "roval", 
+  "lengths_mi": [
+   2.28
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-daytona-beach-road-course", 
+  "name": "Daytona Beach Road Course", 
+  "location": "Daytona Beach, Florida", 
+  "shape": "roval", 
+  "lengths_mi": [
+   3.61
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-bristol-dirt", 
+  "name": "Bristol Dirt", 
+  "location": "Bristol, Tennessee", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.533
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-austin", 
+  "name": "Austin", 
+  "location": "Austin, Texas", 
+  "shape": "road course", 
+  "lengths_mi": [
+   3.41
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-nashville", 
+  "name": "Nashville", 
+  "location": "Lebanon, Tennessee", 
+  "shape": "intermediate oval", 
+  "lengths_mi": [
+   1.333
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-elkhart-lake", 
+  "name": "Elkhart Lake", 
+  "location": "Elkhart Lake, Wisconsin", 
+  "shape": "road course", 
+  "lengths_mi": [
+   4.048
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-indianapolis-road-course", 
+  "name": "Indianapolis Road Course", 
+  "location": "Speedway, Indiana", 
+  "shape": "roval", 
+  "lengths_mi": [
+   2.439
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-st-louis", 
+  "name": "St. Louis", 
+  "location": "Madison, Illinois", 
+  "shape": "egg-shaped oval", 
+  "lengths_mi": [
+   1.25
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-chicago", 
+  "name": "Chicago", 
+  "location": "Chicago, Illinois", 
+  "shape": "street course", 
+  "lengths_mi": [
+   2.14, 
+   2.2
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-newton", 
+  "name": "Newton", 
+  "location": "Newton, Iowa", 
+  "shape": "short tri-oval", 
+  "lengths_mi": [
+   0.875
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-mexico-city", 
+  "name": "Mexico City", 
+  "location": "Mexico City, Mexico", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.518
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-tucson", 
+  "name": "Tucson", 
+  "location": "Tucson, Arizona", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-santa-clarita", 
+  "name": "Santa Clarita", 
+  "location": "Santa Clarita, California", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.333
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-bakersfield", 
+  "name": "Bakersfield", 
+  "location": "Bakersfield, California", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-portland-short-track", 
+  "name": "Portland Short Track", 
+  "location": "Portland, Oregon", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-monroe", 
+  "name": "Monroe", 
+  "location": "Monroe, Washington", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.646
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-odessa", 
+  "name": "Odessa", 
+  "location": "Odessa, Missouri", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5, 
+   0.543
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-louisville", 
+  "name": "Louisville", 
+  "location": "Louisville, Kentucky", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.438, 
+   0.354
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-milwaukee", 
+  "name": "Milwaukee", 
+  "location": "West Allis, Wisconsin", 
+  "shape": "flat mile", 
+  "lengths_mi": [
+   1.0, 
+   1.015
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-dacono", 
+  "name": "Dacono", 
+  "location": "Dacono, Colorado", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-topeka", 
+  "name": "Topeka", 
+  "location": "Topeka, Kansas", 
+  "shape": "road course", 
+  "lengths_mi": [
+   1.8, 
+   2.1
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-brownsburg", 
+  "name": "Brownsburg", 
+  "location": "Brownsburg, Indiana", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.686
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-flemington", 
+  "name": "Flemington", 
+  "location": "Flemington, New Jersey", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.625
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-nazareth", 
+  "name": "Nazareth", 
+  "location": "Nazareth, Pennsylvania", 
+  "shape": "one-mile oval", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-orlando", 
+  "name": "Orlando", 
+  "location": "Bay Lake, Florida", 
+  "shape": "one-mile oval", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-colorado-springs", 
+  "name": "Colorado Springs", 
+  "location": "Fountain, Colorado", 
+  "shape": "one-mile oval", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-memphis", 
+  "name": "Memphis", 
+  "location": "Millington, Tennessee", 
+  "shape": "short tri-oval", 
+  "lengths_mi": [
+   0.75
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-portland", 
+  "name": "Portland", 
+  "location": "Portland, Oregon", 
+  "shape": "road course", 
+  "lengths_mi": [
+   1.967, 
+   1.95
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-cicero", 
+  "name": "Cicero", 
+  "location": "Cicero, Illinois", 
+  "shape": "one-mile oval", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-mansfield", 
+  "name": "Mansfield", 
+  "location": "Mansfield, Ohio", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-rossburg", 
+  "name": "Rossburg", 
+  "location": "Rossburg, Ohio", 
+  "shape": "high-banked dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-bowmanville", 
+  "name": "Bowmanville", 
+  "location": "Bowmanville, Ontario", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.459
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-knoxville", 
+  "name": "Knoxville", 
+  "location": "Knoxville, Iowa", 
+  "shape": "dirt oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-lexington", 
+  "name": "Lexington", 
+  "location": "Lexington, Ohio", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.258
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-connecticut", 
+  "name": "Connecticut", 
+  "location": "Lakeville, Connecticut", 
+  "shape": "road course", 
+  "lengths_mi": [
+   1.53
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-asheboro", 
+  "name": "Asheboro", 
+  "location": "Asheboro, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-rougemont", 
+  "name": "Rougemont", 
+  "location": "Rougemont, North Carolina", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-braselton", 
+  "name": "Braselton", 
+  "location": "Braselton, Georgia", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.52
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-braselton-short-track", 
+  "name": "Braselton Short Track", 
+  "location": "Braselton, Georgia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-barberville", 
+  "name": "Barberville", 
+  "location": "Barberville, Florida", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-radford", 
+  "name": "Radford", 
+  "location": "Radford, Virginia", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.416
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-montreal", 
+  "name": "Montreal", 
+  "location": "Montreal, Quebec", 
+  "shape": "road course", 
+  "lengths_mi": [
+   2.709
+  ], 
+  "surfaces": [
+   "road"
+  ]
+ }, 
+ {
+  "id": "ov-san-diego", 
+  "name": "San Diego", 
+  "location": "San Diego, California", 
+  "shape": "street course", 
+  "lengths_mi": [], 
+  "surfaces": []
+ }, 
+ {
+  "id": "ov-toledo", 
+  "name": "Toledo", 
+  "location": "Toledo, Ohio", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-marne", 
+  "name": "Marne", 
+  "location": "Marne, Michigan", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.438
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-elko", 
+  "name": "Elko", 
+  "location": "Elko, Minnesota", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.375
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-springfield", 
+  "name": "Springfield", 
+  "location": "Springfield, Illinois", 
+  "shape": "dirt mile", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-oregon", 
+  "name": "Oregon", 
+  "location": "Oregon, Wisconsin", 
+  "shape": "short oval", 
+  "lengths_mi": [
+   0.5
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }, 
+ {
+  "id": "ov-duquoin", 
+  "name": "DuQuoin", 
+  "location": "DuQuoin, Illinois", 
+  "shape": "dirt mile", 
+  "lengths_mi": [
+   1.0
+  ], 
+  "surfaces": [
+   "dirt"
+  ]
+ }, 
+ {
+  "id": "ov-salem", 
+  "name": "Salem", 
+  "location": "Salem, Indiana", 
+  "shape": "high-banked short oval", 
+  "lengths_mi": [
+   0.555
+  ], 
+  "surfaces": [
+   "paved"
+  ]
+ }
+]

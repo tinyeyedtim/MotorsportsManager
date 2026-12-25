@@ -1,0 +1,5 @@
+// Mini games: slides, dives, pace notes played well, fuel gamble, ice race
+import { open } from '../play.mjs'; const { p, T, shot, errs, close } = await open({ settings: { autoSpot: true, autoStart: true, autoPit: true, seen: { race: 1, spot: 1, notes: 1 } } }); const w = ms => p.waitForTimeout(ms);
+await T('Practice'); await w(500); await shot('p0'); console.log(await p.evaluate(() => document.querySelector('.screen').innerText.replace(/\n+/g, ' | ').slice(0, 500)));
+await p.evaluate(() => { window.mm; }); try { await p.getByRole('button', { name: /slide|dirt/i }).first().click(); await w(1500); await shot('p1'); for (let k = 0; k < 3; k++) { const b = p.locator('.spot button.primary').last(); for (let i = 0; i < 12; i++) { const r = await b.boundingBox().catch(() => null); if (!r) break; await p.mouse.move(r.x + 50, r.y + 40); await p.mouse.down(); await w(220); await p.mouse.up(); await w(170); } await w(700); if (k === 0) await shot('p2'); } await w(900); await shot('p3'); } catch (e) { console.log(e.message.slice(0, 300)); }
+console.log(errs); await close();

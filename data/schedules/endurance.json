@@ -1,0 +1,1417 @@
+{
+ "1960": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null, 
+   "stand_in": "no real race this year"
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1961": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null, 
+   "stand_in": "no real race this year"
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1962": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 3, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1963": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 3, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1964": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": null, 
+   "distance_km": 2000
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1965": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": null, 
+   "distance_km": 2000
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1966": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1967": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1968": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1969": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "stand_in": "the real 24-hour race here began in 1970"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1970": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1971": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1972": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 6, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1973": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1974": [
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "check": "believed not held in real life; keep as optional event"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1975": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "check": "believed not held in real life; keep as optional event"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1976": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1977": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1978": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1979": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1980": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1981": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1982": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1983": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24, 
+   "check": "believed not held in real life; keep as optional event"
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1984": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1985": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1986": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1987": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1988": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1989": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1990": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1991": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1992": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1993": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1994": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1995": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1996": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1997": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1998": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "1999": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2000": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2001": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2002": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2003": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2004": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2005": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2006": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2007": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2008": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2009": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2010": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2011": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2012": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2013": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2014": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2015": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2016": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2017": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2018": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2019": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2020": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2021": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2022": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2023": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2024": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2025": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ], 
+ "2026": [
+  {
+   "round": 1, 
+   "name": "Daytona Beach", 
+   "month": "January/February", 
+   "hours": 24, 
+   "distance_km": null
+  }, 
+  {
+   "round": 2, 
+   "name": "Nürburg", 
+   "month": "May/June", 
+   "hours": 24
+  }, 
+  {
+   "round": 3, 
+   "name": "Le Mans", 
+   "month": "June", 
+   "hours": 24
+  }
+ ]
+}

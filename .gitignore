@@ -1,0 +1,12 @@
+reference_private/
+scripts/private/
+References/
+REFERENCES_NOTES.md
+node_modules/
+dist/
+tools/node/
+screenshots/
+public/data/
+*.log
+.publish/
+.site/

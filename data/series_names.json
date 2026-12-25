@@ -1,0 +1,38 @@
+{
+ "karting": {
+  "name": "Tiny Wheels Cup"
+ },
+ "formula_3": {
+  "name": "Formula Free"
+ },
+ "formula_2": {
+  "name": "Formula Too"
+ },
+ "formula_1": {
+  "name": "Formula Won"
+ },
+ "dirt": {
+  "name": "Mudslinger Nationals"
+ },
+ "stock_regional": {
+  "name": "PARKA Series"
+ },
+ "stock_second": {
+  "name": "Almost Cup Series"
+ },
+ "stock_truck": {
+  "name": "Pickup Line Truck Series"
+ },
+ "stock_cup": {
+  "name": "Turn Left Cup"
+ },
+ "rally_national": {
+  "name": "Really Local Rally"
+ },
+ "rally": {
+  "name": "World Really Championship"
+ },
+ "endurance": {
+  "name": "The No Sleep Trilogy"
+ }
+}
