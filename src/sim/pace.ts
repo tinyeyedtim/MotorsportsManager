@@ -13,7 +13,9 @@ export function turnsFor(seed: number, n: number, o: { codriver?: number; surfac
 export const early = (s: Surface, rain = false) => s === 'ice' ? .3 : s === 'snow' ? .18 : rain ? .1 : 0;
 /** Grades one turn. `dt` is seconds from the right moment, minus is early. No answer is wrong. */
 export function grade(t: Turn, a: { dir: Dir; gear: Gear; dt: number } | null, lv: Level): Grade { const W = K.window[lv]; if (!a || a.dir !== t.dir || Math.abs(a.dt) > W * K.late) return 'wrong'; const q = a.gear - t.need; if (q >= 2) return 'wrong'; const b = Math.abs(a.dt), g: Grade = b <= W * .45 ? 'perfect' : b <= W ? 'good' : 'late'; if (q === 1 || q <= -2) return 'late'; if (q === -1 && g === 'perfect') return 'good'; return g; }
-/** Three wrong within five turns and the car is off for good. Easy allows one more. */
-export const wrecked = (g: Grade[], lv: Level) => { const n = lv === 'easy' ? 4 : 3; return g.slice(-5).filter(x => x === 'wrong').length >= n; };
+/** Turns missed in a row up to now. */
+export const missed = (g: Grade[]) => { let n = 0; for (let i = g.length - 1; i >= 0 && g[i] === 'wrong'; i--) n++; return n; };
+/** Every fifth miss in a row is a roll of the dice. `roll` is 0 to 1. */
+export const wrecked = (g: Grade[], lv: Level, roll: number) => { const n = missed(g); return n > 0 && n % K.row === 0 && roll < K.crash[lv]; };
 export interface StageOut { /** Share of stage time won (minus) or lost (plus). */ delta: number; wreck: boolean; /** 0 to 1, for scores. */ q: number; n: Record<Grade, number> }
-export function tally(g: Grade[], turns: number, wreck: boolean): StageOut { const n = { perfect: 0, good: 0, late: 0, wrong: 0 }; for (const x of g) n[x]++; const delta = (n.perfect * K.pay.perfect + n.good * K.pay.good + n.late * K.pay.late + n.wrong * K.pay.wrong) * 13 / turns; return { delta: clamp(delta, -.04, .2), wreck, q: clamp((n.perfect + n.good * .8 + n.late * .4) / turns, 0, 1), n }; }
+export function tally(g: Grade[], turns: number, wreck: boolean): StageOut { const n = { perfect: 0, good: 0, late: 0, wrong: 0 }; for (const x of g) n[x]++; const delta = -(K.best - K.goodWin) * (n.perfect / turns) ** K.climb + K.worst * (n.wrong / turns) ** K.sting - K.goodWin * (n.perfect + n.good) / turns + K.lateCost * n.late * 13 / turns; return { delta: clamp(delta, -K.best, K.worst), wreck, q: clamp((n.perfect + n.good * .8 + n.late * .4) / turns, 0, 1), n }; }
