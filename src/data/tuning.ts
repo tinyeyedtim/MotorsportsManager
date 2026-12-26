@@ -20,7 +20,7 @@ export const TUNING = {
   },
   rating: { carBiasPull: 0.25 },
   career: { partFade: 0.085, topFade: 16, rivalChase: 0.012, ownerCap: 0.75, titleReply: 6, heatMax: 16, stockTarget: 1.3, rivalEdge: { stock_second: -4, stock_cup: -5, stock_truck: -4, rally_national: 4, rally: 14 }, prize: { rally: 0.72 } }, // weekly fade of parts, extra fade at the top, how fast rich rivals catch a runaway leader, cash the owner leaves in the account (share of a year)
-  minigame: { playerShare: 0.6, spotWindow: { easy: 1.6, normal: 1.1, hard: 0.7 } as Record<string, number> },
+  minigame: { playerShare: 0.6, spotWindow: { easy: 14, normal: 10, hard: 7 } as Record<string, number> },
   /** Fraction of a midfield team's yearly budget. */
   money: { prizePool: 0.55, sponsorBase: 0.62, ownerShare: 0.34, wageDriver: 0.16, wageStaff: 0.22, travel: 0.14, partCost: 0.02, buildCost: 0.09, crashCost: 0.012, entryFee: 0.05 }
 };
