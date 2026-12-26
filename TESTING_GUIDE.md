@@ -9,7 +9,7 @@
 ## What to try, in this order
 1. **Mini games** on the main menu (5 minutes). Do a pit stop in the 1960s and one in the 2020s. Then the grid start, Rally stage and dirt slide. Is the timing fair with your thumbs?
 2. **Single race** (5 minutes). Turn Left Cup, any year. Try all three views: Follow, Track, Data. Press Push and watch the tire bar, then Box this lap.
-   Then race again and choose **Drive it yourself** on the strategy screen. Try one oval and one road course, about 4 minutes each. Do the clues feel fair?
+   Then race again and choose **Drive it yourself** on the strategy screen. Try one oval and one road course, about 4 minutes each. Force a lane, use the slingshot, and bump someone on the oval. Do the odds feel fair, and is winning hard enough?
 3. **New career, Road to Formula** (20 minutes). Read the four intro panels, then do the first race weekend by hand: practice sliders, qualifying, race. Back in the garage, follow the "Now run the team" list.
 4. **Finish a season.** Press **Auto prep for next race** and Quick result. Do the crew's choices make sense? Do the stories feel fresh? Look at the season review and pick what to do next.
 5. **New career, Rally.** Drive one stage yourself, let the driver take the next, then choose repairs in the service park.
@@ -31,7 +31,7 @@ Almost everything is in `src/data/tuning.ts`:
 | `race.passBase` | How easy passing is |
 | `race.accidentScale`, `failureScale`, `cautionScale` | Crashes, breakdowns, cautions |
 | `race.pushGain`, `pushWear` | What Push gives and costs |
-| `drive` | Drive it yourself: length, lanes, mistakes, wreck odds |
+| `drive` | Drive it yourself: length, lanes, odds, slingshot, bump. `lead` sets how hard it is to win |
 | `stage` | Rally stages: timing windows and time won or lost |
 | `minigame.playerShare`, `spotWindow` | How much your hands matter, and how long you get |
 | `career.rivalEdge` | Makes rivals in one series stronger (plus) or weaker (minus) |

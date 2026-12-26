@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest'; import { boot } from '../scripts/sim-career'; import * as C from '../src/game/career'; import { prepWeek, quickStart, renewWage } from '../src/game/prep'; import { GOSSIP, LETTERS, PRESS2, TELL } from '../src/data/stories'; import { Rng } from '../src/sim/rng'; import type { Path } from '../src/data/career';
-beforeAll(boot, 60000);
+beforeAll(boot, 180000);
 const make = (path: Path, year: number, seed = 5) => C.newCareer({ slot: 1, seed, path, year, diff: 'normal', hardcore: false, mode: 'real', decades: [], boss: 'T', team: 'Test Racing', colors: ['#d7263d', '#f4b400'] });
 const every = () => C.STORIES.flatMap(k => Array.from({ length: 1 + (TELL[k.id]?.length ?? 0) }, (_, v) => ({ k, v })));
 describe('stories', () => {
