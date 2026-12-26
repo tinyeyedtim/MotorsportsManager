@@ -4,7 +4,7 @@ export interface Skills { pace: number; racecraft: number; consistency: number; 
 /** Car stats, 0-100. 50 is an average car for that year. */
 export interface CarStats { power: number; reliability: number; downforce: number; drag: number; grip: number; braking: number; weight: number; tireCare: number; fuelUse: number; pitAccess: number }
 export interface Entry { id: string; name: string; num: string; team: string; colors: [string, string]; player: boolean; skills: Skills; car: CarStats; setup: number; crew: number; spotter: number; strategist: number; cls?: number; /** Everyone who shares this car in a 24-hour race. */ mates?: { id: string; name: string; skills: Skills }[] }
-export interface Layout { km: number; turns: number; pts: number[] }
+export interface Layout { km: number; turns: number; pts: number[]; bridge?: [number, number] }
 export interface Track { name: string; place: string; kind: 'road' | 'street' | 'oval' | 'kart'; shape?: string; bank?: number; dirt?: boolean; layouts: Record<string, Layout> }
 export interface Compound { key: string; name: string; short: string; color: string; pace: number; wear: number; wet: number }
 export interface Stint { tire: string; toLap: number }

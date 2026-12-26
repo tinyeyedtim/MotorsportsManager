@@ -2,6 +2,7 @@
 
 - **Formula 1 seasons, drivers, circuits and circuit outlines:** adapted from F1DB (https://github.com/f1db/f1db), Creative Commons Attribution 4.0. Names were changed for this game, and ratings were calculated from results. This credit must stay with the game.
 - **NASCAR results 1960–2025:** nascaR.data by Kyle Grealis (https://github.com/kyleGrealis/nascaR.data), GPL-3 or later, with data from DriverAverages.com. Check the terms with the author before selling the game or publishing these files.
+- **Real circuit outlines:** 79 circuit layouts in `data/tracks/real.json` are © OpenStreetMap contributors (https://www.openstreetmap.org/copyright), Open Database License 1.0. They were traced, joined and simplified for this game.
 - **Rally calendars, ARCA champions, 24-hour race winners, 2026 F2 and F3 fields:** Wikipedia, Creative Commons Attribution-ShareAlike.
 - **2026 stock car schedules:** CBS Sports and NASCAR.com listings.
 

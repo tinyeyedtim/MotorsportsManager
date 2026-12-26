@@ -5,4 +5,4 @@ const known: [string, string, number, SeriesKey, number][] = [['gp-monza','3',19
 ['ov-daytona-beach','1',2015,'stock_cup',47],['ov-bristol','1',2010,'stock_cup',16],['ov-martinsville','1',2005,'stock_cup',20.5],['ov-atlanta','1',2005,'stock_cup',30],['ov-darlington','1',1965,'stock_cup',36.5],['ov-daytona-beach','1',1965,'stock_cup',53],['ov-indianapolis','1',2005,'stock_cup',50],['ov-pennsylvania','1',2010,'stock_cup',54],['ov-sonoma','1',2010,'stock_cup',77]];
 describe('lap times', () => { it('are close to the era', () => { const rows: string[] = []; let bad = 0;
   for (const [id, l, y, s, real] of known) { const t = T[id], L = t.layouts[l], p = profile(L.pts, L.km, t.bank ?? 0, spec(s, y, { kind: t.kind, km: L.km, dirt: t.dirt }), t.kind); const e = p.lap / real - 1; if (Math.abs(e) > .12) bad++; rows.push(`${id}-${l} ${y} ${p.lap.toFixed(1)} vs ${real} ${(e * 100).toFixed(0)}% top ${p.topSpeed.toFixed(0)}`); }
-  console.log(rows.join('\n')); expect(bad).toBeLessThanOrEqual(2); }); });
+  console.log(rows.join('\n')); expect(bad).toBe(0); }); });
