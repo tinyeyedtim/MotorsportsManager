@@ -7,7 +7,7 @@
 - Saves stay on each device. Use **Saves, Export file** to move one.
 
 ## What to try, in this order
-1. **Practice** (5 minutes). Do a pit stop in the 1960s and one in the 2020s. Then the grid start, pace notes and dirt slide. Is the timing fair with your thumbs?
+1. **Mini games** on the main menu (5 minutes). Do a pit stop in the 1960s and one in the 2020s. Then the grid start, pace notes and dirt slide. Is the timing fair with your thumbs?
 2. **Single race** (5 minutes). Turn Left Cup, any year. Try all three views: Follow, Track, Data. Press Push and watch the tire bar, then Box this lap.
 3. **New career, Road to Formula** (20 minutes). Follow the "Your first week" list. Do one race weekend by hand: practice sliders, qualifying, race.
 4. **Finish a season.** Use Skip ahead and Quick result. Look at the season review and pick what to do next.
