@@ -18,8 +18,20 @@ export const TUNING = {
     accidentScale: 1.0, failureScale: 1.0, cautionScale: 1.0,
     spotterOnTime: 0.55, spotterLate: 2, spotterMissed: 4, spotterWrong: 9
   },
+  /** Drive it yourself. Speeds are shares of normal pace, times are seconds you sit and play. */
+  drive: {
+    seconds: 185, squeeze: .45, lap: [18, 44], // driving time for a race, how much a real lap is shortened, shortest and longest lap
+    spread: .5, row: .2,                       // how much of the real pace gap counts, gap between grid rows
+    low: [.010, -.006], high: [-.004, .008], groove: .005, // inside and wall lanes: gain in the corner, gain on the straight; how much lanes come and go
+    draft: .02, alone: .01, push: .008, save: .009, pushWear: 1.75, saveWear: .5, wear: .016, cliff: .12, life: .66, damage: .006,
+    gain: .042, meh: .03, slow: .09, spinV: .25, // a good call, a so-so one, a mistake, a spin
+    slowT: { easy: 1.8, normal: 2.6, hard: 3 }, spin: { easy: 1.5, normal: 2.1, hard: 2.5 }, window: { easy: 14, normal: 20, hard: 28 }, look: { easy: 4.2, normal: 3.3, hard: 2.4 },
+    trap: .125, wall: .05, every: [15, 23], cornerGap: 7, pit: 5.2, pull: .35, chase: .014
+  },
+  /** Rally stage you drive. Pay is the share of stage time for one of 13 turns. Windows are seconds either side. */
+  stage: { gap: { easy: 3.1, normal: 2.6, hard: 2.15 }, window: { easy: .42, normal: .3, hard: .22 }, late: 1.9, combo: .22, speedUp: .045, pay: { perfect: -.0025, good: 0, late: .005, wrong: .025 }, wreckOut: { easy: 0, normal: .45, hard: .65 } },
   rating: { carBiasPull: 0.25 },
-  career: { partFade: 0.085, topFade: 16, rivalChase: 0.012, ownerCap: 0.75, titleReply: 6, heatMax: 16, stockTarget: 1.3, rivalEdge: { stock_second: -4, stock_cup: -5, stock_truck: -4, rally_national: 4, rally: 14 }, prize: { rally: 0.72 } }, // weekly fade of parts, extra fade at the top, how fast rich rivals catch a runaway leader, cash the owner leaves in the account (share of a year)
+  career: { storyChance: .24, partFade: 0.085, topFade: 16, rivalChase: 0.012, ownerCap: 0.75, titleReply: 6, heatMax: 16, stockTarget: 1.3, rivalEdge: { stock_second: -4, stock_cup: -5, stock_truck: -4, rally_national: 4, rally: 14 }, prize: { rally: 0.72 } }, // weekly fade of parts, extra fade at the top, how fast rich rivals catch a runaway leader, cash the owner leaves in the account (share of a year)
   minigame: { playerShare: 0.6, spotWindow: { easy: 14, normal: 10, hard: 7 } as Record<string, number> },
   /** Fraction of a midfield team's yearly budget. */
   money: { prizePool: 0.55, sponsorBase: 0.62, ownerShare: 0.34, wageDriver: 0.16, wageStaff: 0.22, travel: 0.14, partCost: 0.02, buildCost: 0.09, crashCost: 0.012, entryFee: 0.05 }
