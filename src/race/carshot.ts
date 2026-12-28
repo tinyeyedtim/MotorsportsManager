@@ -1,0 +1,7 @@
+/** Studio photo of a comic car for menus, cards and posters: three-quarter view, nose to the left. */
+import * as T from 'three'; import { G } from './ink3d'; import { raceCar } from './cars3d'; import type { CarKind } from '../ui/art';
+let r: T.WebGLRenderer | null | undefined; const shots = new Map<string, string>();
+export function carShot(kind: CarKind, year: number, col: [string, string], num: string): string | null {
+  const k = [kind, year, col, num].join(); const old = shots.get(k); if (old) return old; if (r === undefined) try { r = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); r.outputColorSpace = T.LinearSRGBColorSpace; r.setSize(568, 260, false); r.setClearColor(0, 0); } catch { r = null; } if (!r || r.getContext().isContextLost()) return null;
+  const s = new T.Scene(), c = new T.PerspectiveCamera(24, 568 / 260, 1, 60), m = raceCar(kind, year, col, num, kind === 'kart' ? 3.1 : 5), was = Object.fromEntries((['uDot', 'uNight', 'uFar', 'uPx', 'uT'] as const).map(q => [q, G[q].value])); m.rotation.y = Math.PI + .5; s.add(m); c.position.set(-.35, 1.9, 7.5); c.lookAt(-.06, .74, 0); G.uDot.value = 6; G.uNight.value = 0; G.uFar.value = 1e4; G.uPx.value = .0016; G.uT.value = .07; r.render(s, c); for (const [q, v] of Object.entries(was)) (G as any)[q].value = v; const u = r.domElement.toDataURL('image/webp', .9); if (shots.size > 160) shots.clear(); shots.set(k, u); return u;
+}

@@ -11,3 +11,9 @@ export function burst(layer: HTMLElement, k: string, x: number, y: number, big =
   const e = h('div.pow', { 'aria-hidden': 'true', style: { left: Math.max(room[0] + wd / 2, Math.min(room[1] - wd / 2, x)) + 'px', top: Math.max(top, y) + 'px', width: wd + 'px', height: hh + 'px', '--r': (Math.random() * 18 - 9).toFixed(1) + 'deg' }, html: `<svg viewBox="-8 -8 116 116" preserveAspectRatio="none"><path d="${d}Z" fill="${c}" stroke="#0b0d11" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>` }, h('b', { style: { 'font-size': 22 * big + 'px' } }, t));
   while (layer.children.length > 5) layer.firstChild!.remove(); layer.append(e); setTimeout(() => e.remove(), settings.reduceMotion ? 500 : 760);
 }
+
+/** A big moment: a slanted comic panel slams across the picture with a face, a car and one huge word. */
+export function splash(host: HTMLElement, o: { word: string; sub?: string; color?: string; face?: string; car?: string; ms?: number; size?: number }): void {
+  host.querySelector('.splash')?.remove(); const z = o.size ?? Math.min(96, Math.max(44, host.clientWidth * 1.5 / Math.max(5, o.word.length))), e = h('div.splash', { 'aria-hidden': 'true', style: { '--c': o.color ?? '#ff3b2f', '--z': z + 'px', '--hold': (o.ms ?? 950) / 1000 + 's' } }, h('div.strip', o.car ? h('div.ride', { html: o.car }) : null, o.face ? h('div.mug', { html: o.face }) : null), h('div.word', o.word, o.sub ? h('span.sub', o.sub) : null));
+  if (settings.reduceMotion) e.style.animation = 'none'; host.append(e); setTimeout(() => e.remove(), (o.ms ?? 950) + 240);
+}
