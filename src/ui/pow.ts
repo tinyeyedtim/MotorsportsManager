@@ -1,5 +1,5 @@
 /** Comic noises: a jagged burst with the sound written in it. */
-import { h } from './dom'; import { settings } from './settings';
+import { h } from './dom'; import { settings } from './settings'; import { panel } from '../audio/audio';
 export const NOISE: Record<string, [string[], string]> = {
   gun: [['BRRRAAP!', 'ZZZRRRT!', 'VRRRT!', 'BRAPP!'], '#ffd12b'], wrench: [['CLINK!', 'TINK!', 'CLANG!', 'KLINK!'], '#7fd6ff'], hammer: [['WHAM!', 'BONK!', 'CLONK!'], '#ff7a59'], jack: [['KA-CHUNK!', 'KLUNK!', 'HUFF!', 'KA-CLANK!'], '#ff9d3b'], fuel: [['GLUG GLUG!', 'GLORP!', 'SLOSH!'], '#8be36b'], stop: [['SKREEEEE!', 'SCREEECH!'], '#fffdf4'], tire: [['THUNK!', 'BOING!', 'FWUMP!'], '#c9a2ff'], go: [['VROOOOM!', 'VRRRAAAP!'], '#ff4a22'], bad: [['CRUNCH!', 'SPROING!', 'OOF!'], '#ff4a4a'], rub: [['SQUEAK!', 'SKWIK!'], '#7fd6ff'], click: [['CLICK!', 'SNAP!', 'ZIP!'], '#ffd12b'],
   write: [['SCRIBBLE!', 'HMMM...', 'TAP TAP!'], '#fffdf4'],
@@ -15,5 +15,5 @@ export function burst(layer: HTMLElement, k: string, x: number, y: number, big =
 /** A big moment: a slanted comic panel slams across the picture with a face, a car and one huge word. */
 export function splash(host: HTMLElement, o: { word: string; sub?: string; color?: string; face?: string; car?: string; ms?: number; size?: number }): void {
   host.querySelector('.splash')?.remove(); const z = o.size ?? Math.min(96, Math.max(44, host.clientWidth * 1.5 / Math.max(5, o.word.length))), e = h('div.splash', { 'aria-hidden': 'true', style: { '--c': o.color ?? '#ff3b2f', '--z': z + 'px', '--hold': (o.ms ?? 950) / 1000 + 's' } }, h('div.strip', o.car ? h('div.ride', { html: o.car }) : null, o.face ? h('div.mug', { html: o.face }) : null), h('div.word', o.word, o.sub ? h('span.sub', o.sub) : null));
-  if (settings.reduceMotion) e.style.animation = 'none'; host.append(e); setTimeout(() => e.remove(), (o.ms ?? 950) + 240);
+  if (settings.reduceMotion) e.style.animation = 'none'; host.append(e); panel(); setTimeout(() => e.remove(), (o.ms ?? 950) + 240);
 }
