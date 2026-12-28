@@ -8,7 +8,11 @@ export const G = { uL: { value: new T.Vector3(.42, .8, .43).normalize() }, uDot:
 const TAIL = `uniform float uNight,uFar;uniform vec3 uFog;vec3 finish(vec3 c,float d){c=mix(c,c*vec3(.36,.38,.72),uNight);return mix(c,mix(uFog,uFog*vec3(.2,.22,.45),uNight),smoothstep(uFar*.5,uFar,d));}`;
 const DOTS = `uniform float uDot;float dots(float k){vec2 q=mat2(.707,-.707,.707,.707)*gl_FragCoord.xy/uDot;float r=length(fract(q)-.5),e=.9/uDot;return smoothstep(-e,e,(1.-k)*.78-r);}`;
 const VERT = `attribute vec3 aCol;attribute float aSel;varying vec3 vN,vC,vI,vW;varying float vS,vD;varying vec2 vU;
+#include <skinning_pars_vertex>
 void main(){vec4 p=vec4(position,1.);vec3 n=normal;vI=vec3(1.);
+#ifdef USE_SKINNING
+mat4 sk=bindMatrixInverse*(skinWeight.x*getBoneMatrix(skinIndex.x)+skinWeight.y*getBoneMatrix(skinIndex.y))*bindMatrix;p=sk*p;n=mat3(sk)*n;
+#endif
 #ifdef USE_INSTANCING
 p=instanceMatrix*p;n=mat3(instanceMatrix)*n;
 #endif
@@ -18,6 +22,7 @@ vI=instanceColor;
 vec4 w=modelMatrix*p;vN=mat3(modelMatrix)*n;vW=w.xyz;vC=aCol;vS=aSel;vU=uv;vec4 v=viewMatrix*w;vD=length(v.xyz);gl_Position=projectionMatrix*v;}`;
 const FRAG = `uniform vec3 uL,uA,uB;uniform sampler2D uMap;uniform float uFlat,uTime,uWave;varying vec3 vN,vC,vI,vW;varying float vS,vD;varying vec2 vU;${TAIL}${DOTS}
 void main(){vec2 u=vU;if(uWave>0.)u.y+=sin(uTime*7.+floor(vU.x*17.)*2.1)*uWave;
+if(vS>2.5&&vS<3.5&&texture2D(uMap,u).a<.5)discard;
 vec3 b=vS<.5?vC:vS<1.5?uA:vS<2.5?uB:vS<3.5?texture2D(uMap,u).rgb:vI;
 float l=dot(normalize(vN),uL)*.5+.5,k=mix(smoothstep(.34,.66,l),1.,uFlat);
 vec3 s=b*vec3(.56,.44,.68);vec3 c=mix(b,s,dots(k));c=mix(c,min(vec3(1.),c*1.12+.1),step(.955,l)*(1.-uFlat));
@@ -35,7 +40,7 @@ export const shadowMat = new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { 
 p=instanceMatrix*p;
 #endif
 vec4 w=modelMatrix*p;float h=max(0.,w.y-y0);w.xz-=uL.xz/uL.y*h*.8;w.y=y0+uY;gl_Position=projectionMatrix*viewMatrix*w;}`, fragmentShader: `uniform float uNight;void main(){gl_FragColor=vec4(mix(vec3(.13,.14,.2),vec3(.05,.05,.12),uNight),1.);}` });
-export interface Model { solid: T.BufferGeometry; line: T.BufferGeometry }
+export interface Model { solid: T.BufferGeometry; line: T.BufferGeometry; /** A different outline pen, for sculpted things. */ pen?: T.Material }
 type UV = (x: number, y: number, z: number, n: T.Vector3) => [number, number];
 /** Collects coloured parts and bakes them into one mesh and one ink outline. */
 export class Kit {
@@ -64,11 +69,11 @@ export function loft(secs: number[][], prof: [number, number][]): T.BufferGeomet
 }
 export const canvasTex = (w: number, h: number, f: (c: CanvasRenderingContext2D) => void, repeat = false) => { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; f(cv.getContext('2d')!); const t = new T.CanvasTexture(cv); t.flipY = false; t.colorSpace = T.NoColorSpace; t.anisotropy = 4; if (repeat) t.wrapS = T.RepeatWrapping; return t; };
 /** Many copies of one model, placed again every frame. */
-export class Pool { a: T.InstancedMesh; b: T.InstancedMesh; s: T.InstancedMesh | null; n = 0; private m = new T.Matrix4(); private q = new T.Quaternion(); private e = new T.Euler(); private p = new T.Vector3(); private k = new T.Vector3();
-  constructor(public model: Model, mat: T.Material, public max: number, scene: T.Object3D, shadow = false) { this.a = new T.InstancedMesh(model.solid, mat, max); this.b = new T.InstancedMesh(model.line, lineMat, max); this.s = shadow ? new T.InstancedMesh(model.solid, shadowMat, max) : null; const c = new Float32Array(max * 3).fill(1); this.a.instanceColor = new T.InstancedBufferAttribute(c, 3); for (const x of [this.a, this.b, this.s]) if (x) { x.frustumCulled = false; x.instanceMatrix.setUsage(T.DynamicDrawUsage); scene.add(x); } this.b.instanceMatrix = this.a.instanceMatrix; if (this.s) this.s.instanceMatrix = this.a.instanceMatrix; }
-  start() { this.n = 0; }
-  put(x: number, y: number, z: number, yaw = 0, sx = 1, sy = sx, sz = sx, col?: Hex) { if (this.n >= this.max) return; this.m.compose(this.p.set(x, y, z), this.q.setFromEuler(this.e.set(0, yaw, 0)), this.k.set(sx, sy, sz)); this.m.toArray(this.a.instanceMatrix.array, this.n * 16); if (col) this.a.instanceColor!.array.set(rgb(col), this.n * 3); this.n++; }
-  end() { for (const x of [this.a, this.b, this.s]) if (x) x.count = this.n; this.a.instanceMatrix.needsUpdate = true; this.a.instanceColor!.needsUpdate = true; }
+export class Pool { /** Where we look from. */ static eye = new T.Vector3(); /** A lighter model for copies far away. */ far: Pool | null = null; reach = 48; a: T.InstancedMesh; b: T.InstancedMesh; s: T.InstancedMesh | null; n = 0; private m = new T.Matrix4(); private q = new T.Quaternion(); private e = new T.Euler(); private p = new T.Vector3(); private k = new T.Vector3();
+  constructor(public model: Model, mat: T.Material, public max: number, scene: T.Object3D, shadow = false) { this.a = new T.InstancedMesh(model.solid, mat, max); this.b = new T.InstancedMesh(model.line, model.pen ?? lineMat, max); this.s = shadow ? new T.InstancedMesh(model.solid, shadowMat, max) : null; const c = new Float32Array(max * 3).fill(1); this.a.instanceColor = new T.InstancedBufferAttribute(c, 3); for (const x of [this.a, this.b, this.s]) if (x) { x.frustumCulled = false; x.instanceMatrix.setUsage(T.DynamicDrawUsage); scene.add(x); } this.b.instanceMatrix = this.a.instanceMatrix; if (this.s) this.s.instanceMatrix = this.a.instanceMatrix; }
+  start() { this.n = 0; this.far?.start(); }
+  put(x: number, y: number, z: number, yaw = 0, sx = 1, sy = sx, sz = sx, col?: Hex): void { if (this.far && Math.hypot(x - Pool.eye.x, y - Pool.eye.y, z - Pool.eye.z) > this.reach * Math.max(1, sy)) return this.far.put(x, y, z, yaw, sx, sy, sz, col); if (this.n >= this.max) return; this.m.compose(this.p.set(x, y, z), this.q.setFromEuler(this.e.set(0, yaw, 0)), this.k.set(sx, sy, sz)); this.m.toArray(this.a.instanceMatrix.array, this.n * 16); if (col) this.a.instanceColor!.array.set(rgb(col), this.n * 3); this.n++; }
+  end() { this.far?.end(); for (const x of [this.a, this.b, this.s]) if (x) { x.count = this.n; x.visible = this.n > 0; } this.a.instanceMatrix.needsUpdate = true; this.a.instanceColor!.needsUpdate = true; }
 }
 /** Flat strips on the ground (road, kerbs, paint), built again every frame or once. Later strips lie on top. */
 export class Ground { mesh: T.Mesh; private pos: Float32Array; private col: Float32Array; private fx: Float32Array; private n = 0; private g = new T.BufferGeometry();

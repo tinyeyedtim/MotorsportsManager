@@ -17,3 +17,6 @@ export function splash(host: HTMLElement, o: { word: string; sub?: string; color
   host.querySelector('.splash')?.remove(); const z = o.size ?? Math.min(96, Math.max(44, host.clientWidth * 1.5 / Math.max(5, o.word.length))), e = h('div.splash', { 'aria-hidden': 'true', style: { '--c': o.color ?? '#ff3b2f', '--z': z + 'px', '--hold': (o.ms ?? 950) / 1000 + 's' } }, h('div.strip', o.car ? h('div.ride', { html: o.car }) : null, o.face ? h('div.mug', { html: o.face }) : null), h('div.word', o.word, o.sub ? h('span.sub', o.sub) : null));
   if (settings.reduceMotion) e.style.animation = 'none'; host.append(e); panel(); setTimeout(() => e.remove(), (o.ms ?? 950) + 240);
 }
+
+/** A small comic panel at the edge of the picture: a face, one word and what happened. */
+export function inset(host: HTMLElement, o: { word: string; sub: string; color: string; face: string; car?: string; ms?: number }): void { host.querySelector('.inset')?.remove(); const e = h('div.inset', { 'aria-hidden': 'true', style: { '--c': o.color, '--hold': (o.ms ?? 1700) / 1000 + 's' } }, o.car ? h('div.ride', { html: o.car }) : null, h('div.mug', { html: o.face }), h('b', o.word), h('span', o.sub)); if (settings.reduceMotion) e.style.animation = 'none'; host.append(e); setTimeout(() => e.remove(), (o.ms ?? 1700) + 220); }
