@@ -7,7 +7,7 @@
 - Saves stay on each device. Use **Saves, Export file** to move one.
 
 ## What to try, in this order
-1. **Mini games** on the main menu (5 minutes). Do a pit stop in the 1960s and one in the 2020s. Then the grid start, Rally stage and dirt slide. Is the timing fair with your thumbs?
+1. **Mini games** on the main menu (5 minutes). Do a pit stop in the 1960s and one in the 2020s. Then the race start, last lap duel, rally stage and dirt slide. Is the timing fair with your thumbs?
 2. **Single race** (5 minutes). Turn Left Cup, any year. Try all three views: Follow, Track, Data. Press Push and watch the tire bar, then Box this lap.
    Then race again and choose **Drive it yourself** on the strategy screen. Try one oval and one road course, about 4 minutes each. Force a lane, use the slingshot, and bump someone on the oval. Do the odds feel fair, and is winning hard enough?
 3. **New career, Road to Formula** (20 minutes). Read the four intro panels, then do the first race weekend by hand: practice sliders, qualifying, race. Back in the garage, follow the "Now run the team" list.

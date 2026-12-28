@@ -105,3 +105,17 @@ img[alt^="Race car"]{max-width:520px;margin:auto}.stars{color:#ffb300;-webkit-te
 @media(min-width:900px){.driveside{gap:14px;padding:16px}.drivedash{min-height:266px}.dlanes button{min-height:118px}}
 @media(max-height:480px){.driveside{padding:7px 9px;gap:7px}.dask{gap:5px}.dask h2{font-size:23px!important}.dask .bubble{font-size:16px;padding:5px 12px}.askrow .mug{width:54px}.dopts button{min-height:48px;font-size:16px;padding:4px}.dask .small{font-size:13px;line-height:1.15}}
 @media(max-width:480px){.card table{font-size:14.5px}.card td,.card th{padding-left:5px;padding-right:5px}}
+
+/* Mini games: the picture fills the screen, the controls sit under the thumbs. */
+.spot>.comic,.startbox>.comic{color:#fffdf4;-webkit-text-stroke:7px var(--ink);paint-order:stroke fill;letter-spacing:1px}
+.pips{display:flex;gap:8px;justify-content:center;padding-top:8px}.pips i{width:34px;height:14px;border:3px solid var(--ink);background:#fffdf4;transform:skewX(-14deg)}.pips .win{background:#ffd12b}.pips .mid{background:#45e07f}.pips .lose{background:#ff4a3a}
+.startview{position:relative}.startlamps{position:absolute;left:0;right:0;top:10px;display:flex;gap:8px;justify-content:center;pointer-events:none}
+.airtag{font:800 15px/1 var(--head);border:3px solid var(--ink);background:#fffdf4;color:#15171c;padding:4px 8px}.airtag[data-k=good]{background:#45e07f}.airtag[data-k=mid]{background:#ffc72c}.airtag[data-k=bad]{background:#ff6b57}
+.dynopick[data-risk="0"]{background:#d8f8e4}.dynopick[data-risk="1"]{background:#ffe9a6}.dynopick[data-risk="2"]{background:#ffc3b8}
+.nosy{display:flex;gap:12px;align-items:center;margin-bottom:14px}.nosy .mug{width:74px;height:74px;flex:none;border:4px solid var(--ink);overflow:hidden}.nosy .mug svg{width:100%;height:100%;display:block}.nosy .bar{margin-top:6px}
+body>.splash{z-index:90}
+@media(min-height:481px){.gamehost .spot{height:auto;display:flex;flex-direction:column;max-height:none}.gamehost .spot .show3d{flex:1;min-height:200px;height:auto!important}.gamehost .spot .startview{flex:1;display:flex;min-height:200px}}
+@media(max-height:480px){.spot:not(.lanes){top:0!important;bottom:0!important;height:auto!important;max-height:none!important;max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:repeat(5,auto) 1fr;column-gap:6px}.spot:not(.lanes)>*{grid-column:2}.spot:not(.lanes)>.show3d,.spot:not(.lanes)>.startview{grid-column:1;grid-row:1/7;height:100%!important;border-bottom:0}.spot:not(.lanes) .show3d{height:100%!important}.gamehost .spot:not(.lanes){padding-top:0}.gamehost .spot:not(.lanes)>:nth-child(2){margin-top:62px}.gamehost .spot.lanes .show3d{height:calc(100dvh - 10px)!important}}
+.spot.lanes .show3d canvas{max-width:none;max-height:none;margin:0}
+.dynopick b{white-space:nowrap}
+.gamehost .spot .show3d canvas,.spot .show3d canvas{max-height:none!important}
