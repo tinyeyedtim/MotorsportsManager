@@ -1,4 +1,5 @@
-import { expect, test } from 'vitest'; import { FX_NAMES, REVS, engineLoop, engineSpec, makeFx } from '../src/audio/synth';
+import { expect, test } from 'vitest'; import fs from 'node:fs'; import { SONGS } from '../src/audio/audio'; import { FX_NAMES, REVS, engineLoop, engineSpec, makeFx } from '../src/audio/synth';
 const check = (name: string, x: Float32Array) => { let s = 0, p = 0; for (const v of x) { s += v * v; p = Math.max(p, Math.abs(v)); } expect(Number.isFinite(s), name + ' has broken samples').toBe(true); expect(Math.sqrt(s / x.length), name + ' is silent').toBeGreaterThan(.03); expect(p, name + ' is too loud').toBeLessThanOrEqual(1); };
-test('every effect makes a sound', () => { expect(FX_NAMES.length).toBe(19); for (const k of FX_NAMES) check(k, makeFx(k)); });
+test('every effect makes a sound', () => { expect(FX_NAMES.length).toBe(21); for (const k of FX_NAMES) check(k, makeFx(k)); });
 test('every engine makes a sound at every speed', () => { for (const k of ['stock', 'dirt', 'f60', 'f70', 'f80', 'f90', 'f06', 'f14', 'kart', 'rally', 'gt']) { expect(engineSpec(k).max).toBeGreaterThan(engineSpec(k).idle); for (const r of REVS) check(k + ' ' + r, engineLoop(k, r)); } });
+test('every picked song has its file', () => { for (const l of Object.values(SONGS)) { expect(l.length).toBeGreaterThan(0); for (const [n, len] of l) expect(fs.statSync(`public/music/${n}.mp3`).size, n).toBeGreaterThan(len / 44100 * 13000); } });

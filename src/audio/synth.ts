@@ -94,6 +94,8 @@ const FX = {
   rub: () => { const s = .8, x = mk(s); mix(x, thump(95, .06, 2.5), 0, 1.1); mix(x, shape(filt(noise(s, 14), 'bp', t => 1900 + 700 * Math.sin(t * 19), 2.4), t => Math.exp(-t / .22) * (.55 + .45 * Math.sin(t * 160))), 0, 1.2); mix(x, crunch(.6, 31, 45, 600, 2600), 0, .6); return drive(x, 1.4); },
   sling: () => { const s = 1.05, bell = t => Math.exp(-(((t - .6) / .19) ** 2)); return mix(shape(filt(noise(s, 5), 'bp', t => 320 + 2900 * bell(t), 1.4), t => bell(t) + .08 * clamp(t * 4, 0, 1)), sweep(s, t => 60 + 130 * bell(t), t => bell(t) * .45), 0, 1); },
   slam: () => room(mix(mix(thump(66, .13, 3.2), puff(.2, 1200, .5, .025), 0, 1.6), strum(82.4, .8, 9), .015, .55), .4, .16, .4),
+  jack: () => { const x = mk(.45), up = t => clamp(t / .02, 0, 1) * clamp((.18 - t) / .01, 0, 1); mix(x, shape(filt(noise(.18, 4), 'bp', t => 700 + 17000 * t, 3), up), 0, 1.3); mix(x, ring(.25, 1480, STEEL, .04), .18, .7); mix(x, sweep(.15, t => 140 * (.6 + 1.2 * Math.exp(-t / .015)), decay(.03), 2), .18, .9); return x; },
+  horn: () => { const x = mk(.5), b = () => { const y = mk(.13); [1, 1.26].forEach((m, i) => mix(y, saw(.13, () => 415 * m, 0, i + 1), 0, .5)); return filt(drive(shape(y, t => clamp(t / .01, 0, 1) * clamp((.13 - t) / .05, 0, 1)), 2), 'bp', 1500, .8); }; mix(x, b(), 0); mix(x, b(), .19); return x; },
   passStock: () => passby('stock'), passF90: () => passby('f90', 3.6, 88, 8)
 };
 export const FX_NAMES = Object.keys(FX);
