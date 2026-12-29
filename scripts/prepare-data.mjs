@@ -6,7 +6,8 @@ const J = f => { const d = JSON.parse(fs.readFileSync(path.join('data', f), 'utf
 const out = 'public/data'; fs.mkdirSync(path.join(out, 'grids'), { recursive: true }); fs.mkdirSync(path.join(out, 'schedules'), { recursive: true });
 // A few names in the source data were still too close to real teams, so they get a proper parody here.
 const CLOSE = 'docs/too_close_names.json', TOO_CLOSE = fs.existsSync(CLOSE) ? JSON.parse(fs.readFileSync(CLOSE, 'utf8')) : {}; // the public copy of data/ already has them applied
-const fix = t => { for (const [a, b] of Object.entries(TOO_CLOSE)) t = t.replaceAll(`"${a} Works"`, `"${b}"`).replaceAll(`"${a}"`, `"${b}"`); return t; };
+const SPOOFS = JSON.parse(fs.readFileSync('src/data/spoofs.json', 'utf8'));
+const fix = t => { for (const [a, b] of Object.entries(TOO_CLOSE)) t = t.replaceAll(`"${a} Works"`, `"${b}"`).replaceAll(`"${a}"`, `"${b}"`); /* Tim's funny team names. Only a whole name changes, so drivers with the same surname keep theirs. */ for (const [a, b] of Object.entries(SPOOFS)) t = t.replaceAll(`"${a}"`, `"${b}"`); return t; };
 const W = (f, d) => fs.writeFileSync(path.join(out, f), fix(JSON.stringify(d)));
 const errors = []; const N = 256;
 

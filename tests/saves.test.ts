@@ -1,0 +1,8 @@
+import { describe, expect, it } from 'vitest'; import { SAVE_VERSION, upgrade } from '../src/game/save'; import { firstName, teamColors } from '../src/sim/field'; import SPOOFS from '../src/data/spoofs.json';
+describe('old saves', () => {
+  it('get the funny team names, and drivers keep theirs', () => { const f = upgrade({ meta: { slot: 1, name: 'Ferrano', detail: '', at: 0, v: 1 }, data: { type: 'career', team: { name: 'Ferrano', colors: ['#fff', '#000'] }, grid: [{ name: 'McLaurin', drivers: [{ id: 'bryce-mclaurin', name: 'Bryce McLaurin' }] }], tm: { 'bryce-mclaurin': 'McLaurin' }, hist: [{ 'Red Bison': 12 }], none: null, n: 4 } }); expect(f.meta).toMatchObject({ name: 'Spaghetti Rosso', v: SAVE_VERSION }); expect(f.data).toEqual({ type: 'career', team: { name: 'Spaghetti Rosso', colors: ['#fff', '#000'] }, grid: [{ name: "McLaggin'", drivers: [{ id: 'bryce-mclaurin', name: 'Bryce McLaurin' }] }], tm: { 'bryce-mclaurin': "McLaggin'" }, hist: [{ 'Dread Bull': 12 }], none: null, n: 4 }); });
+  it('leave a new save alone', () => { const d = { team: { name: 'My Team' } }; expect(upgrade({ meta: { slot: 1, name: 'My Team', detail: '', at: 0, v: SAVE_VERSION }, data: d }).data).toBe(d); });
+  it('no two teams share a new name', () => { const v = Object.values(SPOOFS); expect(new Set(v).size).toBe(v.length); });
+  it('renamed teams keep their car', () => { for (const [a, b] of Object.entries(SPOOFS)) expect(firstName(b)).toBe(a); });
+  it('renamed teams keep their paint', () => { for (const a of ['Ferrano', 'Team Pensky', 'Lotis']) expect(teamColors((SPOOFS as Record<string, string>)[a])).toEqual(teamColors(a)); });
+});
