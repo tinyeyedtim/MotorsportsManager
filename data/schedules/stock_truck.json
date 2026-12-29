@@ -16,8 +16,8 @@
    "name": "Tucson", 
    "length_mi": 0.375, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 76, 
+   "laps": 200, 
+   "distance_mi": 75, 
    "field": 30
   }, 
   {
@@ -338,8 +338,8 @@
    "name": "Flemington", 
    "length_mi": 0.625, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 128, 
+   "laps": 200, 
+   "distance_mi": 125, 
    "field": 30
   }, 
   {
@@ -358,8 +358,8 @@
    "name": "Nashville Fairgrounds", 
    "length_mi": 0.596, 
    "surface": "paved", 
-   "laps": 255, 
-   "distance_mi": 152, 
+   "laps": 250, 
+   "distance_mi": 149, 
    "field": 34
   }, 
   {
@@ -378,8 +378,8 @@
    "name": "New Hampshire", 
    "length_mi": 1.058, 
    "surface": "paved", 
-   "laps": 206, 
-   "distance_mi": 218, 
+   "laps": 200, 
+   "distance_mi": 211.6, 
    "field": 30
   }, 
   {
@@ -388,8 +388,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 255, 
-   "distance_mi": 134, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -500,8 +500,8 @@
    "name": "Monroe", 
    "length_mi": 0.646, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 131, 
+   "laps": 200, 
+   "distance_mi": 129.2, 
    "field": 32
   }, 
   {
@@ -600,8 +600,8 @@
    "name": "Brownsburg", 
    "length_mi": 0.686, 
    "surface": "paved", 
-   "laps": 202, 
-   "distance_mi": 139, 
+   "laps": 200, 
+   "distance_mi": 137.2, 
    "field": 34
   }, 
   {
@@ -620,8 +620,8 @@
    "name": "Nashville Fairgrounds", 
    "length_mi": 0.596, 
    "surface": "paved", 
-   "laps": 256, 
-   "distance_mi": 153, 
+   "laps": 250, 
+   "distance_mi": 149, 
    "field": 34
   }, 
   {
@@ -650,8 +650,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 256, 
-   "distance_mi": 135, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -772,8 +772,8 @@
    "name": "Watkins Glen", 
    "length_mi": 2.45, 
    "surface": "road", 
-   "laps": 65, 
-   "distance_mi": 159, 
+   "laps": 62, 
+   "distance_mi": 151.9, 
    "field": 34
   }, 
   {
@@ -792,8 +792,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 206, 
-   "distance_mi": 110, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 38
   }, 
   {
@@ -972,8 +972,8 @@
    "name": "Las Vegas", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 169, 
-   "distance_mi": 254, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 40
   }
  ], 
@@ -984,8 +984,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 172, 
-   "distance_mi": 258, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 34
   }, 
   {
@@ -1014,7 +1014,7 @@
    "name": "Bakersfield", 
    "length_mi": 0.5, 
    "surface": "paved", 
-   "laps": 301, 
+   "laps": 300, 
    "distance_mi": 150, 
    "field": 34
   }, 
@@ -1054,8 +1054,8 @@
    "name": "Odessa", 
    "length_mi": 0.543, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 111, 
+   "laps": 200, 
+   "distance_mi": 108.6, 
    "field": 32
   }, 
   {
@@ -1074,8 +1074,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 179, 
-   "distance_mi": 268, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 37
   }, 
   {
@@ -1144,8 +1144,8 @@
    "name": "New Hampshire", 
    "length_mi": 1.058, 
    "surface": "paved", 
-   "laps": 202, 
-   "distance_mi": 214, 
+   "laps": 200, 
+   "distance_mi": 211.6, 
    "field": 33
   }, 
   {
@@ -1154,8 +1154,8 @@
    "name": "Brownsburg", 
    "length_mi": 0.686, 
    "surface": "paved", 
-   "laps": 201, 
-   "distance_mi": 138, 
+   "laps": 200, 
+   "distance_mi": 137.2, 
    "field": 34
   }, 
   {
@@ -1326,8 +1326,8 @@
    "name": "Monroe", 
    "length_mi": 0.646, 
    "surface": "paved", 
-   "laps": 207, 
-   "distance_mi": 134, 
+   "laps": 200, 
+   "distance_mi": 129.2, 
    "field": 32
   }, 
   {
@@ -1376,8 +1376,8 @@
    "name": "New Hampshire", 
    "length_mi": 1.058, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 216, 
+   "laps": 200, 
+   "distance_mi": 211.6, 
    "field": 34
   }, 
   {
@@ -1446,8 +1446,8 @@
    "name": "Dover", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 203, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 34
   }, 
   {
@@ -1478,8 +1478,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 104, 
-   "distance_mi": 260, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -1538,8 +1538,8 @@
    "name": "Colorado Springs", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 204, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 34
   }, 
   {
@@ -1698,8 +1698,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 159, 
-   "distance_mi": 159, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -1800,8 +1800,8 @@
    "name": "Milwaukee", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 203, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -1830,8 +1830,8 @@
    "name": "New Hampshire", 
    "length_mi": 1.058, 
    "surface": "paved", 
-   "laps": 207, 
-   "distance_mi": 219, 
+   "laps": 200, 
+   "distance_mi": 211.6, 
    "field": 34
   }, 
   {
@@ -1920,8 +1920,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 152, 
-   "distance_mi": 152, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -1942,8 +1942,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 106, 
-   "distance_mi": 265, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -1962,8 +1962,8 @@
    "name": "Bakersfield", 
    "length_mi": 0.5, 
    "surface": "paved", 
-   "laps": 255, 
-   "distance_mi": 128, 
+   "laps": 250, 
+   "distance_mi": 125, 
    "field": 36
   }, 
   {
@@ -1982,8 +1982,8 @@
    "name": "Charlotte", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 136, 
-   "distance_mi": 204, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }, 
   {
@@ -2204,8 +2204,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 133, 
-   "distance_mi": 205, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 36
   }, 
   {
@@ -2214,8 +2214,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 254, 
-   "distance_mi": 134, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -2224,8 +2224,8 @@
    "name": "Mansfield", 
    "length_mi": 0.5, 
    "surface": "paved", 
-   "laps": 252, 
-   "distance_mi": 126, 
+   "laps": 250, 
+   "distance_mi": 125, 
    "field": 36
   }, 
   {
@@ -2274,8 +2274,8 @@
    "name": "Milwaukee", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 205, 
-   "distance_mi": 205, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -2294,8 +2294,8 @@
    "name": "Kentucky", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 153, 
-   "distance_mi": 230, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 36
   }, 
   {
@@ -2304,8 +2304,8 @@
    "name": "St. Louis", 
    "length_mi": 1.25, 
    "surface": "paved", 
-   "laps": 174, 
-   "distance_mi": 218, 
+   "laps": 160, 
+   "distance_mi": 200, 
    "field": 34
   }, 
   {
@@ -2344,8 +2344,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 206, 
-   "distance_mi": 110, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 36
   }, 
   {
@@ -2354,8 +2354,8 @@
    "name": "Richmond", 
    "length_mi": 0.75, 
    "surface": "paved", 
-   "laps": 209, 
-   "distance_mi": 157, 
+   "laps": 200, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -2424,8 +2424,8 @@
    "name": "Darlington", 
    "length_mi": 1.366, 
    "surface": "paved", 
-   "laps": 150, 
-   "distance_mi": 205, 
+   "laps": 147, 
+   "distance_mi": 200.8, 
    "field": 36
   }, 
   {
@@ -2466,8 +2466,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 135, 
-   "distance_mi": 208, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 36
   }, 
   {
@@ -2496,8 +2496,8 @@
    "name": "Mansfield", 
    "length_mi": 0.5, 
    "surface": "paved", 
-   "laps": 254, 
-   "distance_mi": 127, 
+   "laps": 250, 
+   "distance_mi": 125, 
    "field": 36
   }, 
   {
@@ -2506,8 +2506,8 @@
    "name": "Charlotte", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 136, 
-   "distance_mi": 204, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }, 
   {
@@ -2556,8 +2556,8 @@
    "name": "Kansas City", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 170, 
-   "distance_mi": 255, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 36
   }, 
   {
@@ -2566,8 +2566,8 @@
    "name": "Kentucky", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 151, 
-   "distance_mi": 226, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 36
   }, 
   {
@@ -2576,8 +2576,8 @@
    "name": "Memphis", 
    "length_mi": 0.75, 
    "surface": "paved", 
-   "laps": 202, 
-   "distance_mi": 152, 
+   "laps": 200, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -2616,8 +2616,8 @@
    "name": "Richmond", 
    "length_mi": 0.75, 
    "surface": "paved", 
-   "laps": 201, 
-   "distance_mi": 151, 
+   "laps": 200, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -2636,8 +2636,8 @@
    "name": "Las Vegas", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 152, 
-   "distance_mi": 228, 
+   "laps": 146, 
+   "distance_mi": 219, 
    "field": 36
   }, 
   {
@@ -2698,8 +2698,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 102, 
-   "distance_mi": 255, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -2708,8 +2708,8 @@
    "name": "Fontana", 
    "length_mi": 2.0, 
    "surface": "paved", 
-   "laps": 106, 
-   "distance_mi": 212, 
+   "laps": 100, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -2718,8 +2718,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 135, 
-   "distance_mi": 208, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 36
   }, 
   {
@@ -2778,8 +2778,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 168, 
-   "distance_mi": 252, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 36
   }, 
   {
@@ -2788,8 +2788,8 @@
    "name": "Michigan", 
    "length_mi": 2.0, 
    "surface": "paved", 
-   "laps": 102, 
-   "distance_mi": 204, 
+   "laps": 100, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -2828,8 +2828,8 @@
    "name": "Memphis", 
    "length_mi": 0.75, 
    "surface": "paved", 
-   "laps": 202, 
-   "distance_mi": 152, 
+   "laps": 200, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -2918,8 +2918,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 148, 
-   "distance_mi": 222, 
+   "laps": 147, 
+   "distance_mi": 220.5, 
    "field": 36
   }, 
   {
@@ -2980,8 +2980,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 253, 
-   "distance_mi": 133, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -3000,8 +3000,8 @@
    "name": "Charlotte", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 136, 
-   "distance_mi": 204, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }, 
   {
@@ -3030,8 +3030,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 169, 
-   "distance_mi": 254, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 35
   }, 
   {
@@ -3080,8 +3080,8 @@
    "name": "Brownsburg", 
    "length_mi": 0.686, 
    "surface": "paved", 
-   "laps": 201, 
-   "distance_mi": 138, 
+   "laps": 200, 
+   "distance_mi": 137.2, 
    "field": 36
   }, 
   {
@@ -3170,8 +3170,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 149, 
-   "distance_mi": 224, 
+   "laps": 147, 
+   "distance_mi": 220.5, 
    "field": 36
   }, 
   {
@@ -3190,8 +3190,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 138, 
-   "distance_mi": 207, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }
  ], 
@@ -3232,8 +3232,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 253, 
-   "distance_mi": 133, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -3252,8 +3252,8 @@
    "name": "Charlotte", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 138, 
-   "distance_mi": 207, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }, 
   {
@@ -3282,8 +3282,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 172, 
-   "distance_mi": 258, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 35
   }, 
   {
@@ -3312,8 +3312,8 @@
    "name": "Memphis", 
    "length_mi": 0.75, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 153, 
+   "laps": 200, 
+   "distance_mi": 150, 
    "field": 35
   }, 
   {
@@ -3352,8 +3352,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 108, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 36
   }, 
   {
@@ -3382,8 +3382,8 @@
    "name": "Las Vegas", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 147, 
-   "distance_mi": 220, 
+   "laps": 146, 
+   "distance_mi": 219, 
    "field": 31
   }, 
   {
@@ -3442,8 +3442,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 137, 
-   "distance_mi": 206, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }
  ], 
@@ -3484,8 +3484,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 251, 
-   "distance_mi": 132, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -3494,8 +3494,8 @@
    "name": "Kansas City", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 132, 
-   "distance_mi": 198, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 35
   }, 
   {
@@ -3554,8 +3554,8 @@
    "name": "Memphis", 
    "length_mi": 0.75, 
    "surface": "paved", 
-   "laps": 201, 
-   "distance_mi": 151, 
+   "laps": 200, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -3584,8 +3584,8 @@
    "name": "Nashville", 
    "length_mi": 1.333, 
    "surface": "paved", 
-   "laps": 154, 
-   "distance_mi": 205, 
+   "laps": 151, 
+   "distance_mi": 201.3, 
    "field": 34
   }, 
   {
@@ -3624,8 +3624,8 @@
    "name": "St. Louis", 
    "length_mi": 1.25, 
    "surface": "paved", 
-   "laps": 162, 
-   "distance_mi": 202, 
+   "laps": 160, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -3664,8 +3664,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 98, 
-   "distance_mi": 261, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -3684,8 +3684,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 151, 
-   "distance_mi": 151, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -3694,8 +3694,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 136, 
-   "distance_mi": 204, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }
  ], 
@@ -3756,8 +3756,8 @@
    "name": "Dover", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 204, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -3776,8 +3776,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 169, 
-   "distance_mi": 254, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 36
   }, 
   {
@@ -3796,8 +3796,8 @@
    "name": "Newton", 
    "length_mi": 0.875, 
    "surface": "paved", 
-   "laps": 205, 
-   "distance_mi": 179, 
+   "laps": 200, 
+   "distance_mi": 175, 
    "field": 36
   }, 
   {
@@ -3826,8 +3826,8 @@
    "name": "Pennsylvania", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 55, 
-   "distance_mi": 138, 
+   "laps": 50, 
+   "distance_mi": 125, 
    "field": 36
   }, 
   {
@@ -3856,8 +3856,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 206, 
-   "distance_mi": 110, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 36
   }, 
   {
@@ -3866,8 +3866,8 @@
    "name": "Joliet", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 154, 
-   "distance_mi": 231, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 36
   }, 
   {
@@ -3906,8 +3906,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 206, 
-   "distance_mi": 108, 
+   "laps": 200, 
+   "distance_mi": 105.2, 
    "field": 36
   }, 
   {
@@ -3916,8 +3916,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 95, 
-   "distance_mi": 253, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -3958,8 +3958,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 103, 
-   "distance_mi": 258, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -4038,8 +4038,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 168, 
-   "distance_mi": 252, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 35
   }, 
   {
@@ -4048,8 +4048,8 @@
    "name": "Kentucky", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 152, 
-   "distance_mi": 228, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 36
   }, 
   {
@@ -4088,8 +4088,8 @@
    "name": "Pennsylvania", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 53, 
-   "distance_mi": 132, 
+   "laps": 50, 
+   "distance_mi": 125, 
    "field": 31
   }, 
   {
@@ -4098,8 +4098,8 @@
    "name": "Michigan", 
    "length_mi": 2.0, 
    "surface": "paved", 
-   "laps": 102, 
-   "distance_mi": 204, 
+   "laps": 100, 
+   "distance_mi": 200, 
    "field": 33
   }, 
   {
@@ -4188,8 +4188,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 148, 
-   "distance_mi": 222, 
+   "laps": 147, 
+   "distance_mi": 220.5, 
    "field": 36
   }, 
   {
@@ -4198,8 +4198,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 119, 
-   "distance_mi": 178, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }
  ], 
@@ -4210,8 +4210,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 109, 
-   "distance_mi": 272, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -4260,8 +4260,8 @@
    "name": "Dover", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 147, 
-   "distance_mi": 147, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 35
   }, 
   {
@@ -4330,8 +4330,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 109, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 36
   }, 
   {
@@ -4410,8 +4410,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 153, 
-   "distance_mi": 153, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -4420,8 +4420,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 140, 
-   "distance_mi": 210, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }
  ], 
@@ -4522,8 +4522,8 @@
    "name": "Rossburg", 
    "length_mi": 0.5, 
    "surface": "dirt", 
-   "laps": 153, 
-   "distance_mi": 76, 
+   "laps": 150, 
+   "distance_mi": 75, 
    "field": 30
   }, 
   {
@@ -4532,8 +4532,8 @@
    "name": "Pennsylvania", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 54, 
-   "distance_mi": 135, 
+   "laps": 50, 
+   "distance_mi": 125, 
    "field": 36
   }, 
   {
@@ -4572,8 +4572,8 @@
    "name": "Newton", 
    "length_mi": 0.875, 
    "surface": "paved", 
-   "laps": 212, 
-   "distance_mi": 186, 
+   "laps": 200, 
+   "distance_mi": 175, 
    "field": 36
   }, 
   {
@@ -4642,8 +4642,8 @@
    "name": "Miami", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 148, 
-   "distance_mi": 222, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }
  ], 
@@ -4664,8 +4664,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 256, 
-   "distance_mi": 135, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 36
   }, 
   {
@@ -4754,8 +4754,8 @@
    "name": "Pennsylvania", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 64, 
-   "distance_mi": 160, 
+   "laps": 60, 
+   "distance_mi": 150, 
    "field": 32
   }, 
   {
@@ -4824,8 +4824,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 95, 
-   "distance_mi": 253, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -4844,8 +4844,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 152, 
-   "distance_mi": 228, 
+   "laps": 147, 
+   "distance_mi": 220.5, 
    "field": 32
   }, 
   {
@@ -4854,8 +4854,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 126, 
-   "distance_mi": 126, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 34
   }, 
   {
@@ -4896,8 +4896,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 258, 
-   "distance_mi": 136, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 32
   }, 
   {
@@ -4916,8 +4916,8 @@
    "name": "Charlotte", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 139, 
-   "distance_mi": 208, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 32
   }, 
   {
@@ -4966,8 +4966,8 @@
    "name": "Kentucky", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 145, 
-   "distance_mi": 218, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 31
   }, 
   {
@@ -4976,8 +4976,8 @@
    "name": "Rossburg", 
    "length_mi": 0.5, 
    "surface": "dirt", 
-   "laps": 154, 
-   "distance_mi": 77, 
+   "laps": 150, 
+   "distance_mi": 75, 
    "field": 32
   }, 
   {
@@ -4986,8 +4986,8 @@
    "name": "Pennsylvania", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 69, 
-   "distance_mi": 172, 
+   "laps": 60, 
+   "distance_mi": 150, 
    "field": 32
   }, 
   {
@@ -5006,8 +5006,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 202, 
-   "distance_mi": 108, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 32
   }, 
   {
@@ -5056,8 +5056,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 98, 
-   "distance_mi": 261, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 32
   }, 
   {
@@ -5128,8 +5128,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 255, 
-   "distance_mi": 134, 
+   "laps": 250, 
+   "distance_mi": 131.5, 
    "field": 32
   }, 
   {
@@ -5138,8 +5138,8 @@
    "name": "Kansas City", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 170, 
-   "distance_mi": 255, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 32
   }, 
   {
@@ -5248,8 +5248,8 @@
    "name": "Bowmanville", 
    "length_mi": 2.459, 
    "surface": "road", 
-   "laps": 66, 
-   "distance_mi": 162, 
+   "laps": 64, 
+   "distance_mi": 157.4, 
    "field": 32
   }, 
   {
@@ -5258,8 +5258,8 @@
    "name": "Joliet", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 151, 
-   "distance_mi": 226, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 32
   }, 
   {
@@ -5470,8 +5470,8 @@
    "name": "Bristol", 
    "length_mi": 0.533, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 108, 
+   "laps": 200, 
+   "distance_mi": 106.6, 
    "field": 32
   }, 
   {
@@ -5520,8 +5520,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 95, 
-   "distance_mi": 253, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 31
   }, 
   {
@@ -5582,8 +5582,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 134, 
-   "distance_mi": 206, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 32
   }, 
   {
@@ -5612,8 +5612,8 @@
    "name": "Dover", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 210, 
-   "distance_mi": 210, 
+   "laps": 200, 
+   "distance_mi": 200, 
    "field": 32
   }, 
   {
@@ -5692,8 +5692,8 @@
    "name": "Rossburg", 
    "length_mi": 0.5, 
    "surface": "dirt", 
-   "laps": 153, 
-   "distance_mi": 76, 
+   "laps": 150, 
+   "distance_mi": 75, 
    "field": 32
   }, 
   {
@@ -5732,8 +5732,8 @@
    "name": "Bowmanville", 
    "length_mi": 2.459, 
    "surface": "road", 
-   "laps": 65, 
-   "distance_mi": 160, 
+   "laps": 64, 
+   "distance_mi": 157.4, 
    "field": 32
   }, 
   {
@@ -5742,8 +5742,8 @@
    "name": "Las Vegas", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 144, 
-   "distance_mi": 216, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 32
   }, 
   {
@@ -5804,8 +5804,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 111, 
-   "distance_mi": 278, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 32
   }, 
   {
@@ -5954,8 +5954,8 @@
    "name": "Michigan", 
    "length_mi": 2.0, 
    "surface": "paved", 
-   "laps": 105, 
-   "distance_mi": 210, 
+   "laps": 100, 
+   "distance_mi": 200, 
    "field": 32
   }, 
   {
@@ -5994,8 +5994,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 98, 
-   "distance_mi": 261, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 32
   }, 
   {
@@ -6004,8 +6004,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 201, 
-   "distance_mi": 106, 
+   "laps": 200, 
+   "distance_mi": 105.2, 
    "field": 32
   }, 
   {
@@ -6036,8 +6036,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 106, 
-   "distance_mi": 265, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 32
   }, 
   {
@@ -6066,8 +6066,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 136, 
-   "distance_mi": 209, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 40
   }, 
   {
@@ -6096,8 +6096,8 @@
    "name": "Kentucky", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 71, 
-   "distance_mi": 106, 
+   "laps": 150, 
+   "distance_mi": 225, 
    "field": 40
   }, 
   {
@@ -6136,8 +6136,8 @@
    "name": "Michigan", 
    "length_mi": 2.0, 
    "surface": "paved", 
-   "laps": 107, 
-   "distance_mi": 214, 
+   "laps": 100, 
+   "distance_mi": 200, 
    "field": 39
   }, 
   {
@@ -6176,8 +6176,8 @@
    "name": "Darlington", 
    "length_mi": 1.366, 
    "surface": "paved", 
-   "laps": 152, 
-   "distance_mi": 208, 
+   "laps": 147, 
+   "distance_mi": 200.8, 
    "field": 34
   }, 
   {
@@ -6226,8 +6226,8 @@
    "name": "Kansas City", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 139, 
-   "distance_mi": 208, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 36
   }, 
   {
@@ -6236,8 +6236,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 152, 
-   "distance_mi": 228, 
+   "laps": 147, 
+   "distance_mi": 220.5, 
    "field": 37
   }, 
   {
@@ -6256,8 +6256,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 156, 
-   "distance_mi": 156, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 33
   }
  ], 
@@ -6268,8 +6268,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 101, 
-   "distance_mi": 252, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -6328,8 +6328,8 @@
    "name": "Kansas City", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 140, 
-   "distance_mi": 210, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 40
   }, 
   {
@@ -6418,8 +6418,8 @@
    "name": "St. Louis", 
    "length_mi": 1.25, 
    "surface": "paved", 
-   "laps": 163, 
-   "distance_mi": 204, 
+   "laps": 160, 
+   "distance_mi": 200, 
    "field": 38
   }, 
   {
@@ -6458,8 +6458,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 99, 
-   "distance_mi": 263, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 40
   }, 
   {
@@ -6468,8 +6468,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 204, 
-   "distance_mi": 107, 
+   "laps": 200, 
+   "distance_mi": 105.2, 
    "field": 40
   }, 
   {
@@ -6490,8 +6490,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 106, 
-   "distance_mi": 265, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -6510,8 +6510,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 135, 
-   "distance_mi": 208, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 36
   }, 
   {
@@ -6550,8 +6550,8 @@
    "name": "Darlington", 
    "length_mi": 1.366, 
    "surface": "paved", 
-   "laps": 149, 
-   "distance_mi": 204, 
+   "laps": 147, 
+   "distance_mi": 200.8, 
    "field": 36
   }, 
   {
@@ -6570,8 +6570,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 149, 
-   "distance_mi": 224, 
+   "laps": 147, 
+   "distance_mi": 220.5, 
    "field": 36
   }, 
   {
@@ -6580,8 +6580,8 @@
    "name": "Charlotte", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 143, 
-   "distance_mi": 214, 
+   "laps": 134, 
+   "distance_mi": 201, 
    "field": 35
   }, 
   {
@@ -6590,8 +6590,8 @@
    "name": "St. Louis", 
    "length_mi": 1.25, 
    "surface": "paved", 
-   "laps": 165, 
-   "distance_mi": 206, 
+   "laps": 160, 
+   "distance_mi": 200, 
    "field": 36
   }, 
   {
@@ -6650,8 +6650,8 @@
    "name": "Brownsburg", 
    "length_mi": 0.686, 
    "surface": "paved", 
-   "laps": 207, 
-   "distance_mi": 142, 
+   "laps": 200, 
+   "distance_mi": 137.2, 
    "field": 36
   }, 
   {
@@ -6690,8 +6690,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 95, 
-   "distance_mi": 253, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -6710,8 +6710,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 154, 
-   "distance_mi": 154, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 35
   }
  ], 
@@ -6722,8 +6722,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 79, 
-   "distance_mi": 198, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -6742,8 +6742,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 137, 
-   "distance_mi": 211, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 36
   }, 
   {
@@ -6762,8 +6762,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 172, 
-   "distance_mi": 258, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 34
   }, 
   {
@@ -6782,8 +6782,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 124, 
-   "distance_mi": 65, 
+   "laps": 200, 
+   "distance_mi": 105.2, 
    "field": 36
   }, 
   {
@@ -6802,8 +6802,8 @@
    "name": "Darlington", 
    "length_mi": 1.366, 
    "surface": "paved", 
-   "laps": 158, 
-   "distance_mi": 216, 
+   "laps": 147, 
+   "distance_mi": 200.8, 
    "field": 36
   }, 
   {
@@ -6832,8 +6832,8 @@
    "name": "St. Louis", 
    "length_mi": 1.25, 
    "surface": "paved", 
-   "laps": 162, 
-   "distance_mi": 202, 
+   "laps": 160, 
+   "distance_mi": 200, 
    "field": 35
   }, 
   {
@@ -6922,8 +6922,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 99, 
-   "distance_mi": 263, 
+   "laps": 94, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -6942,8 +6942,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 179, 
-   "distance_mi": 179, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 36
   }
  ], 
@@ -6954,8 +6954,8 @@
    "name": "Daytona Beach", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 101, 
-   "distance_mi": 252, 
+   "laps": 100, 
+   "distance_mi": 250, 
    "field": 36
   }, 
   {
@@ -6964,8 +6964,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 135, 
-   "distance_mi": 208, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 33
   }, 
   {
@@ -7034,8 +7034,8 @@
    "name": "Darlington", 
    "length_mi": 1.366, 
    "surface": "paved", 
-   "laps": 150, 
-   "distance_mi": 205, 
+   "laps": 147, 
+   "distance_mi": 200.8, 
    "field": 32
   }, 
   {
@@ -7084,8 +7084,8 @@
    "name": "Pennsylvania", 
    "length_mi": 2.5, 
    "surface": "paved", 
-   "laps": 70, 
-   "distance_mi": 175, 
+   "laps": 60, 
+   "distance_mi": 150, 
    "field": 36
   }, 
   {
@@ -7196,8 +7196,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 135, 
-   "distance_mi": 208, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 32
   }, 
   {
@@ -7256,8 +7256,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 174, 
-   "distance_mi": 261, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 32
   }, 
   {
@@ -7406,8 +7406,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 90, 
-   "distance_mi": 239, 
+   "laps": 85, 
+   "distance_mi": 226.1, 
    "field": 36
   }, 
   {
@@ -7416,8 +7416,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 107, 
+   "laps": 200, 
+   "distance_mi": 105.2, 
    "field": 35
   }, 
   {
@@ -7426,8 +7426,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 161, 
-   "distance_mi": 161, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 34
   }
  ], 
@@ -7449,8 +7449,8 @@
    "name": "Atlanta", 
    "length_mi": 1.54, 
    "surface": "paved", 
-   "laps": 135, 
-   "distance_mi": 208, 
+   "laps": 130, 
+   "distance_mi": 200.2, 
    "field": 32, 
    "stand_in": "copied from 2025"
   }, 
@@ -7515,8 +7515,8 @@
    "name": "Fort Worth", 
    "length_mi": 1.5, 
    "surface": "paved", 
-   "laps": 174, 
-   "distance_mi": 261, 
+   "laps": 167, 
+   "distance_mi": 250.5, 
    "field": 32, 
    "stand_in": "copied from 2025"
   }, 
@@ -7680,8 +7680,8 @@
    "name": "Talladega", 
    "length_mi": 2.66, 
    "surface": "paved", 
-   "laps": 90, 
-   "distance_mi": 239, 
+   "laps": 85, 
+   "distance_mi": 226.1, 
    "field": 36, 
    "stand_in": "copied from 2025"
   }, 
@@ -7691,8 +7691,8 @@
    "name": "Martinsville", 
    "length_mi": 0.526, 
    "surface": "paved", 
-   "laps": 203, 
-   "distance_mi": 107, 
+   "laps": 200, 
+   "distance_mi": 105.2, 
    "field": 35, 
    "stand_in": "copied from 2025"
   }, 
@@ -7702,8 +7702,8 @@
    "name": "Phoenix", 
    "length_mi": 1.0, 
    "surface": "paved", 
-   "laps": 161, 
-   "distance_mi": 161, 
+   "laps": 150, 
+   "distance_mi": 150, 
    "field": 34, 
    "stand_in": "copied from 2025"
   }

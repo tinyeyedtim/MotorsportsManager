@@ -19,8 +19,9 @@ export const TUNING = {
     spotterOnTime: 0.55, spotterLate: 2, spotterMissed: 4, spotterWrong: 9
   },
   /** Drive it yourself. Speeds are shares of normal pace, times are seconds you sit and play. */
+  smart: { minutes: [4.5, 10.5], quiet: [2, 400], slow: 2, yellow: 10, pit: 4, fight: 6, gap: 16, fights: .3, finish: 45 }, // smart speed. minutes: aim for a 25% and a full race, the real thing runs about a tenth over; quiet: slowest and fastest for quiet laps; slow, pit: speed in a big moment and at a stop; yellow: slowest under caution; fight, gap: seconds a close fight stays slow and seconds between two; fights: most of the time they may take; finish: seconds for the last laps
   drive: {
-    seconds: 185, squeeze: .45, lap: [18, 44], // driving time for a race, how much a real lap is shortened, shortest and longest lap
+    laps: { oval: 10, road: 5, kart: 10 }, squeeze: .45, lap: [18, 44], shortLap: 23, // laps in a driven race (dirt ovals are ovals), how much a real lap is shortened, shortest and longest lap, longest in a ten lap race
     spread: 1.3, row: .2,                       // how much of the real pace gap counts, gap between grid rows
     low: [.010, -.006], high: [-.004, .008], groove: .005, // inside and wall lanes: gain in the corner, gain on the straight; how much lanes come and go
     draft: .02, alone: .01, push: .008, save: .009, pushWear: 1.75, saveWear: .5, wear: .016, cliff: .12, life: .66, damage: .006,

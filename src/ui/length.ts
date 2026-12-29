@@ -1,0 +1,4 @@
+import { seg } from './app'; import { h } from './dom'; import { raceConfig, type Round } from '../game/weekend'; import type { GameDb } from '../game/db'; import type { SeriesKey } from '../sim/types';
+export const LENGTHS = [25, 50, 75, 100]; export const okLength = (p: number) => LENGTHS.includes(p) ? p : 25;
+/** Race length buttons. With a race given, each one shows its real number of laps. */
+export const lengthSeg = (val: number, on: (v: number) => void, at?: { db: GameDb; series: SeriesKey; year: number; r: Round }) => seg<number>(LENGTHS.map(p => { const t = p === 100 ? 'Full' : p + '%'; return [p, at ? h('span', t, h('small', { style: { display: 'block', 'font-size': '13px', 'line-height': '1.1' } }, `${raceConfig(at.db, at.series, at.year, at.r, { seed: 1, pct: p, entries: [] }).cfg.laps} laps`)) : t]; }), okLength(val), on, 'Race length');
