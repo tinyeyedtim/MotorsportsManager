@@ -16,7 +16,7 @@ export const ANTI = new Set(['ov-san-diego', 'ov-augusta', 'ov-charlotte-road-co
 export const BRIDGES = new Set(['gp-suzuka-1', 'gp-suzuka-2', 'gp-monza-2', 'kt-brandon-1']);
 // Start line where it is not on the longest straight: [across, down] as shares of the longer side of the outline.
 const all = (id, from, to, at) => Object.fromEntries(Array.from({ length: to - from + 1 }, (_, i) => [`${id}-${from + i}`, at]));
-export const STARTS = { ...all('gp-indianapolis', 1, 1, [0, .6]), 'gp-stavelot-1': [.33, .15], ...all('gp-stavelot', 2, 4, [.17, .1]), 'gp-reims-2': [.69, .51],
+export const STARTS = { ...all('gp-indianapolis', 1, 1, [0, .6]), 'gp-stavelot-1': [.377, .158], ...all('gp-stavelot', 2, 4, [.17, .1]), 'gp-reims-2': [.69, .51],
   ...all('gp-northamptonshire', 1, 7, [.44, .02]), 'gp-northamptonshire-8': [.07, .68], ...all('gp-monza', 3, 7, [.02, .6]), 'gp-riverside-1': [.62, .53], 'gp-nurburg-1': [.29, .87],
   ...all('gp-watkins-glen', 1, 3, [.02, .27]), ...all('gp-hockenheim', 1, 3, [.05, .52]), 'gp-le-castellet-1': [.5, .29], 'gp-le-castellet-2': [.27, .27], 'gp-le-castellet-3': [.46, .33],
   'gp-sao-paulo-1': [.02, .6], 'gp-sao-paulo-2': [.01, .63], ...all('gp-montreal', 3, 6, [.27, .79]), ...all('gp-imola', 1, 3, [.6, .06]), 'gp-jerez-de-la-frontera-1': [.58, .87],

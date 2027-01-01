@@ -1,0 +1,7 @@
+import { describe, it, expect } from 'vitest'; import fs from 'node:fs'; import { Geo, M } from '../src/race/geo'; import { across, pitPath, tidy, toRoad } from '../src/race/places';
+const T = JSON.parse(fs.readFileSync('public/data/tracks.json', 'utf8')), geos = Object.entries(T).map(([k, t]: [string, any]) => { const L: any = Object.values(t.layouts)[0]; return [k, new Geo(L.pts, L.km, t.kind, L.bridge ?? null)] as const; });
+describe('things beside the road', () => {
+  it('puts the start gantry straight across the road on every track', () => { for (const [k, g] of geos) { const a = across(g, 0), dx = g.x[1] - g.x[M - 1], dy = g.y[1] - g.y[M - 1]; expect(Math.abs(Math.cos(a) * dx - Math.sin(a) * dy) / Math.hypot(dx, dy), k).toBeLessThan(.02); } });
+  it('clears the road and the pit lane, and never stacks buildings', () => { const [, g] = geos.find(([k]) => k === 'gp-budapest')!, hw = g.w / 2, at = (k: string, i: number, o: number) => { const [x, z] = g.at(i, o); return { k, x, z, yaw: Math.atan2(g.nx[i] * Math.sign(o || 1), g.ny[i] * Math.sign(o || 1)), s: 1 }; };
+    const good = at('stand', 0, -g.side * (hw + 14)), gate = at('gantry', 0, 0), all = [good, gate, at('stand', 1, -g.side * (hw + 15)), at('stand', 0, 2), at('round', 0, hw), at('board', 0, g.side * g.pitOff), { ...at('round', 0, -g.side * (hw + 18)) }]; expect(tidy(all, g)).toEqual([good, gate]); expect(toRoad(g, g.x[5], g.y[5])).toBeLessThan(.01); expect(pitPath(g).length).toBeGreaterThan(20); });
+});
